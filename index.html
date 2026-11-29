@@ -4,18 +4,1752 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
-  <body>
-    <form action="">
-      <label for="name">First_Name</label>
-      <input type="text" id="name" name="name" placeholder="Enter your name" />
-      <label for="password">Password</label>
-      <input
-        type="password"
-        id="password"
-        name="password"
-        placeholder="Enter your password"
-      />
-    </form>
+
+  <body
+    class="bg-white text-gray-900 font-['asans',sans-serif] antialiased selection:bg-[#F7D056] selection:text-[#141E7A]"
+  >
+    <!-- ==================== HEADER ==================== -->
+    <header
+      class="absolute inset-x-0 top-0 z-[999] block w-full min-w-0 bg-[#F4F4F4]"
+    >
+      <!-- NAVBAR CONTAINER -->
+      <div
+        class="mx-auto w-full max-w-[1760px] px-[40px] max-[767px]:px-[16px] max-[380px]:px-[12px]"
+      >
+        <nav
+          class="relative flex min-h-[90px] w-full items-center justify-between py-[12px] max-[767px]:min-h-[70px] max-[380px]:min-h-[64px]"
+        >
+          <!-- LOGO -->
+          <div class="shrink-0">
+            <a href="index.html" class="inline-block">
+              <img
+                src="./assets/logo.png"
+                alt="EDU-PREDICT"
+                class="block h-auto w-full max-w-[325px] max-[1100px]:max-w-[240px] max-[767px]:max-w-[190px] max-[480px]:max-w-[145px] max-[380px]:max-w-[120px]"
+              />
+            </a>
+          </div>
+
+          <!-- DESKTOP NAVIGATION -->
+          <div
+            id="desktopNav"
+            class="absolute left-1/2 hidden -translate-x-1/2 min-[1100px]:block"
+          >
+            <ul class="flex items-center whitespace-nowrap">
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="index.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Home
+                </a>
+              </li>
+
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="about.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  About
+                </a>
+              </li>
+
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="course.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Courses
+                </a>
+              </li>
+
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="categories.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Categories
+                </a>
+              </li>
+
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="faculty.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Faculty
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="contact.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- RIGHT SIDE BUTTONS -->
+          <div class="ml-auto flex shrink-0 items-center">
+            <!-- LOGIN -->
+            <a
+              href="login.html"
+              class="mr-[24px] whitespace-nowrap font-['asans'] text-[18px] text-black transition-colors duration-300 hover:text-[#131C7D] xl:text-[20px] max-[767px]:mr-[12px] max-[480px]:hidden"
+            >
+              Log In
+            </a>
+
+            <!-- REGISTER BUTTON -->
+            <a
+              href="register.html"
+              class="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-[50px] bg-[#131C7D] px-[24px] py-[14px] font-['asans'] text-[18px] text-white shadow-[0_4px_12px_rgba(19,28,125,0.15)] transition-all duration-300 hover:-translate-y-[3px] hover:bg-[#2535B5] hover:shadow-[0_8px_18px_rgba(19,28,125,0.25)] active:translate-y-0 xl:text-[20px] max-[767px]:px-[15px] max-[767px]:py-[11px] max-[767px]:text-[15px] max-[380px]:px-[11px] max-[380px]:py-[9px] max-[380px]:text-[13px]"
+            >
+              Register Now
+            </a>
+          </div>
+
+          <!-- HAMBURGER BUTTON -->
+          <button
+            type="button"
+            id="menuBtn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+            class="ml-[18px] hidden h-[40px] w-[40px] shrink-0 cursor-pointer items-center justify-center rounded-[6px] text-[24px] text-[#131C7D] transition-colors duration-300 hover:bg-[#E7E8F5] max-[1099px]:flex max-[380px]:ml-[10px]"
+          >
+            <i id="menuIcon" class="fa-solid fa-bars"></i>
+          </button>
+
+          <!-- MOBILE NAVIGATION DROPDOWN -->
+          <div
+            id="mobileNav"
+            class="absolute left-0 right-0 top-full z-[1000] hidden w-full rounded-b-[10px] border-t border-[#E5E5E5] bg-[#F4F4F4] px-[20px] py-[20px] shadow-[0_8px_25px_rgba(0,0,0,0.12)] max-[380px]:px-[16px]"
+          >
+            <ul class="flex w-full flex-col items-start">
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="index.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Home
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="about.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  About Institute
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="courses.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Courses
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="categories.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Categories
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="faculty.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Faculty
+                </a>
+              </li>
+
+              <li class="w-full py-[13px]">
+                <a
+                  href="contact.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!--  MAIN CONTENT -->
+    <main>
+      <!--  SECTION 1: HERO  -->
+
+      <section
+        id="home"
+        class="bg-white py-12 sm:py-16 lg:py-20 xl:py-24 overflow-hidden"
+      >
+        <!-- CONTAINER -->
+        <div class="container max-w-[1760px] mx-auto px-5 sm:px-6">
+          <!-- ROW -->
+          <div class="row flex flex-wrap items-center">
+            <!-- LEFT COLUMN: COL-50 -->
+            <div
+              class="col col-50 w-full lg:w-1/2 max-w-[842px] lg:pr-8 xl:pr-12"
+            >
+              <!-- TOP BADGE -->
+              <div
+                class="inline-flex items-center bg-[#F1F2FA] text-[#141E7A] text-xs sm:text-sm font-medium px-4 py-1.5 rounded-full"
+              >
+                <img
+                  src="./assets/homepage/2nd logo.png"
+                  alt=""
+                  class="object-contain mr-2"
+                />
+                <span>AI-Powered Academic Management System</span>
+              </div>
+
+              <!-- MAIN HEADING -->
+              <h1
+                class="font-['slab'] text-[84px] font-medium text-black leading-[1.12] tracking-normal max-w-[842px] mt-6"
+              >
+                <span class="bg-[#F7D056] px-2 py-0.5 rounded-md inline-block">
+                  Explore
+                </span>
+                AI, Machine Learning,
+                <span class="text-[#141E7A]">Python and Data Science</span>
+              </h1>
+
+              <!-- DESCRIPTION -->
+              <p
+                class="text-sm sm:text-base xl:text-lg text-gray-600 leading-relaxed mt-6 max-w-[700px]"
+              >
+                Master in-demand tech skills with intelligent learning and
+                predictive academic analytics.
+              </p>
+
+              <!-- CTA BUTTON -->
+              <div class="pt-5">
+                <a
+                  href="#courses"
+                  class="inline-flex items-center justify-center bg-[#141E7A] hover:bg-[#0D145B] text-white text-sm sm:text-base font-medium px-8 py-3.5 rounded-full shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5"
+                >
+                  Explore Courses
+                </a>
+              </div>
+
+              <!-- HERO STATS -->
+              <div class="pt-8 sm:pt-10 flex items-center">
+                <div class="pr-10 sm:pr-14">
+                  <p
+                    class="text-2xl sm:text-3xl xl:text-4xl font-bold text-gray-900"
+                  >
+                    120+
+                  </p>
+                  <p class="text-xs sm:text-sm text-gray-500 mt-1">
+                    Countries Reached
+                  </p>
+                </div>
+
+                <div>
+                  <p
+                    class="text-2xl sm:text-3xl xl:text-4xl font-bold text-gray-900"
+                  >
+                    600+
+                  </p>
+                  <p class="text-xs sm:text-sm text-gray-500 mt-1">
+                    Courses Available
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: COL-50 -->
+            <div
+              class="col col-50 w-full lg:w-1/2 max-w-[842px] mt-20 lg:mt-0 lg:pl-8 xl:pl-12 flex justify-center lg:justify-end"
+            >
+              <!-- IMAGE WRAPPER: 526PX -->
+              <div class="relative w-full max-w-[526px]">
+                <!-- BACKGROUND AND STUDENT IMAGE -->
+                <div
+                  class="bg-[#EFEFFB] rounded-3xl pt-8 px-4 sm:px-6 pb-0 overflow-hidden shadow-sm"
+                >
+                  <img
+                    src="./assets/homepage/banner1.png"
+                    alt="Engineering Student Holding Laptop"
+                    class="w-full h-[300px] sm:h-[380px] md:h-[430px] xl:h-[490px] object-contain object-bottom mx-auto transition-transform duration-500 hover:scale-[1.03]"
+                  />
+                </div>
+
+                <!-- SUCCESS RATE CARD -->
+                <div
+                  class="absolute -top-6 left-2 sm:-left-8 bg-white rounded-2xl shadow-xl border border-gray-100 p-3 sm:p-5 w-40 sm:w-52 text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl"
+                >
+                  <div class="relative w-28 sm:w-32 h-16 mx-auto">
+                    <svg
+                      viewBox="0 0 120 65"
+                      class="w-full h-full overflow-visible"
+                    >
+                      <path
+                        d="M 10 60 A 50 50 0 0 1 110 60"
+                        fill="none"
+                        stroke="#E5E7EB"
+                        stroke-width="10"
+                        stroke-linecap="round"
+                      />
+
+                      <path
+                        d="M 10 60 A 50 50 0 0 1 104 38"
+                        fill="none"
+                        stroke="#99CE47"
+                        stroke-width="10"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+
+                    <span
+                      class="absolute inset-x-0 bottom-0 text-lg sm:text-xl font-bold text-gray-900"
+                    >
+                      90%
+                    </span>
+                  </div>
+
+                  <p
+                    class="text-[10px] sm:text-xs text-gray-500 font-medium mt-1"
+                  >
+                    Student Success Rate
+                  </p>
+                </div>
+
+                <!-- PINK VIDEO ICON -->
+                <div
+                  class="absolute -top-4 right-2 sm:-right-4 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#F8C8E0] text-black flex items-center justify-center shadow-lg transition-transform duration-300 hover:scale-110"
+                >
+                  <svg
+                    class="w-4 h-4 sm:w-5 sm:h-5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
+                    />
+                  </svg>
+                </div>
+
+                <!-- ENROLLED STUDENTS CARD -->
+                <div
+                  class="absolute -bottom-6 right-1 sm:-right-6 bg-white rounded-2xl shadow-xl border border-gray-100 p-3 sm:p-4 w-52 sm:w-72 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl"
+                >
+                  <div class="flex items-center -space-x-2 mb-2.5">
+                    <img
+                      src="./assets/homepage/frame1.png"
+                      alt="Student 1"
+                      class="rounded-full border-2 border-white object-cover bg-[#EFEFFB]"
+                    />
+
+                    <img
+                      src="./assets/homepage/Frame 2.png"
+                      alt="Student 2"
+                      class="rounded-full border-2 border-white object-cover bg-[#EFEFFB]"
+                    />
+
+                    <img
+                      src="./assets/homepage/Frame 3.png"
+                      alt="Student 3"
+                      class="rounded-full border-2 border-white object-cover bg-[#EFEFFB]"
+                    />
+
+                    <img
+                      src="./assets/homepage/Frame 4.png"
+                      alt="Student 4"
+                      class="mt-3"
+                    />
+                  </div>
+
+                  <p
+                    class="text-[10px] sm:text-xs text-gray-600 leading-snug font-medium"
+                  >
+                    More than <span>50,000+</span> students enrolled around the
+                    world
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 2: COURSES ==================== -->
+      <section id="courses" class="bg-[#F7D056] py-16 sm:py-20 lg:py-24">
+        <div class="max-w-[1760px] mx-auto px-6">
+          <!-- Section Header -->
+          <div class="mb-10 sm:mb-12">
+            <div
+              class="inline-flex items-center gap-2 bg-white/90 text-[#141E7A] text-xs sm:text-sm font-medium px-4 py-1.5 rounded-full mb-4 shadow-sm"
+            >
+              <img
+                src="./assets/homepage/2nd logo.png"
+                alt=""
+                class="w-4 object-contain"
+              />
+              <span>Our Programs</span>
+            </div>
+
+            <div
+              class="flex flex-col sm:flex-row sm:items-end justify-between gap-4"
+            >
+              <h2
+                class="font-slab font-bold text-[56px] text-gray-900 leading-tight"
+              >
+                Explore Our Career-Focused
+                <span class="text-[#141E7A]">Courses</span>
+              </h2>
+              <a
+                href="#courses"
+                class="inline-flex items-center gap-1.5 text-sm font-semibold text-gray-900 border-b-2 border-gray-900 pb-0.5 hover:text-[#141E7A] hover:border-[#141E7A] transition-colors w-fit shrink-0"
+              >
+                <span>View all courses</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Courses Grid -->
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 lg:gap-7"
+          >
+            <!-- Course Card 1: Python Programming -->
+            <article
+              class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl border border-transparent hover:border-[#141E7A]/20 transition-all duration-300 hover:-translate-y-2 flex flex-col"
+            >
+              <div class="h-52 sm:h-56 w-full overflow-hidden bg-gray-900">
+                <img
+                  src="./assets/homepage/python.png"
+                  alt="Python Programming Course"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <h3
+                  class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-[#141E7A] transition-colors mb-2"
+                >
+                  Python Programming
+                </h3>
+                <p
+                  class="text-xs sm:text-sm text-gray-500 leading-relaxed mb-5 flex-1"
+                >
+                  Learn Python, OOP, data structures, and automation through
+                  practical projects.
+                </p>
+                <div
+                  class="flex flex-wrap items-center gap-4 text-xs text-gray-500 pb-4 mb-4 border-b border-gray-100"
+                >
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg
+                      class="w-4 h-4 text-gray-400"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    16 Weeks
+                  </span>
+
+                  <span class="text-gray-500"
+                    ><i class="fa-solid fa-graduation-cap"></i
+                  ></span>
+                  Beginner-Advanced
+                </div>
+                <div class="flex items-center justify-between mb-5">
+                  <span class="text-xl font-bold text-gray-900">₹28,500</span>
+                  <span
+                    class="inline-flex items-center gap-1 text-xs sm:text-sm text-gray-500"
+                  >
+                    <svg
+                      class="w-4 h-4 text-[#F5B727] fill-current"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                      />
+                    </svg>
+                    4.8
+                  </span>
+                </div>
+                <a
+                  href="#start-learning"
+                  class="w-full bg-[#141E7A] hover:bg-[#0D145B] text-white text-sm font-medium py-3 rounded-full text-center transition-all duration-300 hover:shadow-md"
+                >
+                  View Details
+                </a>
+              </div>
+            </article>
+
+            <!-- Course Card 2: Django Development -->
+            <article
+              class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl border border-transparent hover:border-[#141E7A]/20 transition-all duration-300 hover:-translate-y-2 flex flex-col"
+            >
+              <div class="h-52 sm:h-56 w-full overflow-hidden bg-gray-900">
+                <img
+                  src="./assets/homepage/django.png"
+                  alt="Django Development Course"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <h3
+                  class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-[#141E7A] transition-colors mb-2"
+                >
+                  Django Development
+                </h3>
+                <p
+                  class="text-xs sm:text-sm text-gray-500 leading-relaxed mb-5 flex-1"
+                >
+                  Build scalable, secure web applications using Django, Python,
+                  and REST APIs.
+                </p>
+                <div
+                  class="flex flex-wrap items-center gap-4 text-xs text-gray-500 pb-4 mb-4 border-b border-gray-100"
+                >
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg
+                      class="w-4 h-4 text-gray-400"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    8 Weeks
+                  </span>
+
+                  <span class="text-gray-500"
+                    ><i class="fa-solid fa-graduation-cap"></i
+                  ></span>
+                  Beginner
+                </div>
+                <div class="flex items-center justify-between mb-5">
+                  <span class="text-xl font-bold text-gray-900">₹14,000</span>
+                  <span
+                    class="inline-flex items-center gap-1 text-xs sm:text-sm text-gray-500"
+                  >
+                    <svg
+                      class="w-4 h-4 text-[#F5B727] fill-current"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                      />
+                    </svg>
+                    4.9
+                  </span>
+                </div>
+                <a
+                  href="#start-learning"
+                  class="w-full bg-[#141E7A] hover:bg-[#0D145B] text-white text-sm font-medium py-3 rounded-full text-center transition-all duration-300 hover:shadow-md"
+                >
+                  View Details
+                </a>
+              </div>
+            </article>
+
+            <!-- Course Card 3: Full Stack Development -->
+            <article
+              class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl border border-transparent hover:border-[#141E7A]/20 transition-all duration-300 hover:-translate-y-2 flex flex-col"
+            >
+              <div class="h-52 sm:h-56 w-full overflow-hidden bg-gray-900">
+                <img
+                  src="./assets/homepage/fullstack.png"
+                  alt="Full Stack Development Course"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <h3
+                  class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-[#141E7A] transition-colors mb-2"
+                >
+                  Full Stack Development
+                </h3>
+                <p
+                  class="text-xs sm:text-sm text-gray-500 leading-relaxed mb-5 flex-1"
+                >
+                  Master front-end, back-end, databases, and cloud deployment
+                  practices.
+                </p>
+                <div
+                  class="flex flex-wrap items-center gap-4 text-xs text-gray-500 pb-4 mb-4 border-b border-gray-100"
+                >
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg
+                      class="w-4 h-4 text-gray-400"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    16 Weeks
+                  </span>
+                  <span class="text-gray-500"
+                    ><i class="fa-solid fa-graduation-cap"></i></span
+                  >Beginner
+                </div>
+                <div class="flex items-center justify-between mb-5">
+                  <span class="text-xl font-bold text-gray-900">₹30,500</span>
+                  <span
+                    class="inline-flex items-center gap-1 text-xs sm:text-sm text-gray-500"
+                  >
+                    <svg
+                      class="w-4 h-4 text-[#F5B727] fill-current"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                      />
+                    </svg>
+                    4.9
+                  </span>
+                </div>
+                <a
+                  href="#start-learning"
+                  class="w-full bg-[#141E7A] hover:bg-[#0D145B] text-white text-sm font-medium py-3 rounded-full text-center transition-all duration-300 hover:shadow-md"
+                >
+                  View Details
+                </a>
+              </div>
+            </article>
+
+            <!-- Course Card 4: Data Science -->
+            <article
+              class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl border border-transparent hover:border-[#141E7A]/20 transition-all duration-300 hover:-translate-y-2 flex flex-col"
+            >
+              <div class="h-52 sm:h-56 w-full overflow-hidden bg-gray-900">
+                <img
+                  src="./assets/homepage/datascience.png"
+                  alt="Data Science Course"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <h3
+                  class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-[#141E7A] transition-colors mb-2"
+                >
+                  Data Science
+                </h3>
+                <p
+                  class="text-xs sm:text-sm text-gray-500 leading-relaxed mb-5 flex-1"
+                >
+                  Learn data analysis, visualization, statistics, and machine
+                  learning.
+                </p>
+                <div
+                  class="flex flex-wrap items-center gap-4 text-xs text-gray-500 pb-4 mb-4 border-b border-gray-100"
+                >
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg
+                      class="w-4 h-4 text-gray-400"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    14 Weeks
+                  </span>
+
+                  <span class="text-gray-500"
+                    ><i class="fa-solid fa-graduation-cap"></i></span
+                  >Beginner to Advanced
+                </div>
+                <div class="flex items-center justify-between mb-5">
+                  <span class="text-xl font-bold text-gray-900">₹24,500</span>
+                  <span
+                    class="inline-flex items-center gap-1 text-xs sm:text-sm text-gray-500"
+                  >
+                    <svg
+                      class="w-4 h-4 text-[#F5B727] fill-current"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                      />
+                    </svg>
+                    4.8
+                  </span>
+                </div>
+                <a
+                  href="#start-learning"
+                  class="w-full bg-[#141E7A] hover:bg-[#0D145B] text-white text-sm font-medium py-3 rounded-full text-center transition-all duration-300 hover:shadow-md"
+                >
+                  View Details
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 3: ABOUT US ==================== -->
+      <section id="about" class="bg-white py-16 sm:py-20 lg:py-24">
+        <div class="max-w-[1760px] mx-auto px-6">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 xl:gap-20 items-center"
+          >
+            <!-- About Image -->
+            <div class="lg:col-span-6">
+              <div class="overflow-hidden rounded-3xl shadow-lg group">
+                <img
+                  src="./assets/homepage/aboutusbanner.png"
+                  alt="Students learning in AI-enabled smart classroom"
+                  class="w-full h-[300px] sm:h-[400px] xl:h-[480px] object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+            </div>
+
+            <!-- About Content -->
+            <div class="lg:col-span-6 space-y-6">
+              <div
+                class="inline-flex items-center gap-2 bg-[#F1F2FA] text-[#141E7A] text-xs sm:text-sm font-medium px-4 py-1.5 rounded-full"
+              >
+                <img
+                  src="./assets/homepage/2nd logo.png"
+                  alt=""
+                  class="w-4 object-contain"
+                />
+                <span>About Us</span>
+              </div>
+
+              <h2
+                class="font-['Roboto_Slab',serif] text-3xl sm:text-4xl lg:text-[44px] font-bold text-gray-900 leading-tight"
+              >
+                We Don't Just Teach,
+                <span class="block mt-1">
+                  We <span class="text-[#141E7A]">Build Future</span>
+                </span>
+              </h2>
+
+              <p
+                class="text-sm sm:text-base text-gray-500 leading-relaxed max-w-xl"
+              >
+                At Edu-Predict, we empower students with AI-driven learning and
+                predictive mentorship to build successful careers.
+              </p>
+
+              <ul class="space-y-3.5 pt-1">
+                <li
+                  class="flex items-center gap-3 text-sm sm:text-base font-medium text-black"
+                >
+                  <span
+                    class="w-6 h-6 rounded-full bg-[#99CE47] text-black flex items-center justify-center shrink-0"
+                  >
+                    <svg
+                      class="w-3.5 h-3.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="3"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                  </span>
+                  <span>AI-Driven Personalized Learning Path</span>
+                </li>
+                <li
+                  class="flex items-center gap-3 text-sm sm:text-base font-medium text-black"
+                >
+                  <span
+                    class="w-6 h-6 rounded-full bg-[#99CE47] text-black flex items-center justify-center shrink-0"
+                  >
+                    <svg
+                      class="w-3.5 h-3.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="3"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                  </span>
+                  <span>Industry-Expert Mentorship</span>
+                </li>
+                <li
+                  class="flex items-center gap-3 text-sm sm:text-base font-medium text-black"
+                >
+                  <span
+                    class="w-6 h-6 rounded-full bg-[#99CE47] text-black flex items-center justify-center shrink-0"
+                  >
+                    <svg
+                      class="w-3.5 h-3.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="3"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                  </span>
+                  <span>Predictive Performance Analytics</span>
+                </li>
+                <li
+                  class="flex items-center gap-3 text-sm sm:text-base font-medium text-black"
+                >
+                  <span
+                    class="w-6 h-6 rounded-full bg-[#99CE47] text-black flex items-center justify-center shrink-0"
+                  >
+                    <svg
+                      class="w-3.5 h-3.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="3"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                  </span>
+                  <span>Career &amp; Placement Assistance</span>
+                </li>
+              </ul>
+
+              <div class="pt-2">
+                <a
+                  href="contact.html"
+                  class="inline-flex items-center justify-center bg-[#141E7A] hover:bg-[#0D145B] text-white text-sm sm:text-base font-medium px-8 py-3 rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
+                >
+                  Know More
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 4: FACULTY ==================== -->
+
+      <section id="faculty" class="bg-white pt-4 pb-16 sm:pb-20 lg:pb-24">
+        <div class="mx-auto max-w-[1760px] px-6">
+          <!-- SECTION HEADER -->
+          <div class="mx-auto mb-12 max-w-2xl text-center sm:mb-14">
+            <div
+              class="mb-4 inline-flex items-center gap-2 rounded-full bg-[#F1F2FA] px-4 py-1.5 text-xs font-medium text-[#141E7A] sm:text-sm"
+            >
+              <img
+                src="./assets/homepage/2nd logo.png"
+                alt=""
+                class="w-4 object-contain"
+              />
+
+              <span>Our Faculty</span>
+            </div>
+
+            <h2
+              class="font-['Roboto_Slab',serif] text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-[44px]"
+            >
+              Learn From Industry Experts Who Guide
+
+              <span class="text-[#141E7A]">Your Path</span>
+            </h2>
+          </div>
+
+          <!-- FACULTY GRID -->
+          <div
+            class="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5"
+          >
+            <!-- MENTOR 1: ARINDAM -->
+            <article
+              class="group flex flex-col justify-between overflow-hidden rounded-2xl border border-transparent bg-[#F1F2FA] px-3 pb-3 pt-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#141E7A]/20 hover:shadow-xl"
+            >
+              <div
+                class="flex h-60 items-end justify-center overflow-hidden sm:h-64"
+              >
+                <img
+                  src="./assets/homepage/arindam.png"
+                  alt="Arindam Chatterjee"
+                  class="h-full w-full object-contain object-bottom transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div
+                class="relative z-10 -mt-8 rounded-xl bg-white p-4 transition-shadow duration-300 group-hover:shadow-lg"
+              >
+                <h3
+                  class="truncate text-sm font-bold text-gray-900 sm:text-base"
+                >
+                  Arindam Chatterjee
+                </h3>
+
+                <p class="mb-3.5 mt-0.5 truncate text-xs text-gray-500">
+                  Python Programming Lead
+                </p>
+
+                <a
+                  href="#"
+                  class="profile-trigger mt-auto flex w-full items-center justify-center rounded-full bg-[#131C7D] px-3 py-2.5 font-['asans'] text-[20px] text-white transition-all duration-300 hover:bg-[#2535B5]"
+                  data-name="Arindam Chatterjee"
+                  data-experience="16 yrs exp"
+                  data-designation="Ex-Senior Architect"
+                  data-image="./assets/faculty_img/first_faculty.png"
+                  data-subject="Python Programming Lead"
+                  data-qualification="M.Tech in Computer Science, Ex-Senior Principal Architect"
+                  data-bio="Arindam brings 16+ years of enterprise software engineering experience to ABC Academy. He specializes in clean Python architecture, data structures, automation pipelines, and mentoring first-time programmers into production-ready backend developers."
+                  data-course-one="Python Programming"
+                  data-course-two="Python + Django Track"
+                >
+                  View Profile
+                </a>
+              </div>
+            </article>
+
+            <!-- MENTOR 2: SNEHA -->
+            <article
+              class="group flex flex-col justify-between overflow-hidden rounded-2xl border border-transparent bg-[#F1F2FA] px-3 pb-3 pt-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#141E7A]/20 hover:shadow-xl"
+            >
+              <div
+                class="flex h-60 items-end justify-center overflow-hidden sm:h-64"
+              >
+                <img
+                  src="./assets/homepage/sneha.png"
+                  alt="Sneha Kulkarni"
+                  class="h-full w-full object-contain object-bottom transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div
+                class="relative z-10 -mt-8 rounded-xl bg-white p-4 transition-shadow duration-300 group-hover:shadow-lg"
+              >
+                <h3
+                  class="truncate text-sm font-bold text-gray-900 sm:text-base"
+                >
+                  Sneha Kulkarni
+                </h3>
+
+                <p class="mb-3.5 mt-0.5 truncate text-xs text-gray-500">
+                  Senior Backend Architect
+                </p>
+
+                <a
+                  href="#faculty"
+                  data-mentor-id="sneha"
+                  class="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#141E7A] px-3 py-2.5 font-['asans'] text-[20px] text-white transition-all duration-300 hover:bg-[#0D145B]"
+                >
+                  <span>View Profile</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- MENTOR 3: ROHAN -->
+            <article
+              class="group flex flex-col justify-between overflow-hidden rounded-2xl border border-transparent bg-[#F1F2FA] px-3 pb-3 pt-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#141E7A]/20 hover:shadow-xl"
+            >
+              <div
+                class="flex h-60 items-end justify-center overflow-hidden sm:h-64"
+              >
+                <img
+                  src="./assets/homepage/rohan.png"
+                  alt="Rohan Deshmukh"
+                  class="h-full w-full object-contain object-bottom transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div
+                class="relative z-10 -mt-8 rounded-xl bg-white p-4 transition-shadow duration-300 group-hover:shadow-lg"
+              >
+                <h3
+                  class="truncate text-sm font-bold text-gray-900 sm:text-base"
+                >
+                  Rohan Deshmukh
+                </h3>
+
+                <p class="mb-3.5 mt-0.5 truncate text-xs text-gray-500">
+                  Full Stack Development
+                </p>
+
+                <a
+                  href="#faculty"
+                  data-mentor-id="rohan"
+                  class="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#141E7A] px-3 py-2.5 font-['asans'] text-[20px] text-white transition-all duration-300 hover:bg-[#0D145B]"
+                >
+                  <span>View Profile</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- MENTOR 4: ANANYA -->
+            <article
+              class="group flex flex-col justify-between overflow-hidden rounded-2xl border border-transparent bg-[#F1F2FA] px-3 pb-3 pt-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#141E7A]/20 hover:shadow-xl"
+            >
+              <div
+                class="flex h-60 items-end justify-center overflow-hidden sm:h-64"
+              >
+                <img
+                  src="./assets/homepage/dr.png"
+                  alt="Dr. Ananya Sengupta"
+                  class="h-full w-full object-contain object-bottom transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div
+                class="relative z-10 -mt-8 rounded-xl bg-white p-4 transition-shadow duration-300 group-hover:shadow-lg"
+              >
+                <h3
+                  class="truncate text-sm font-bold text-gray-900 sm:text-base"
+                >
+                  Dr. Ananya Sengupta
+                </h3>
+
+                <p class="mb-3.5 mt-0.5 truncate text-xs text-gray-500">
+                  Data Science &amp; AI Specialist
+                </p>
+
+                <a
+                  href="#faculty"
+                  data-mentor-id="anaya"
+                  class="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#141E7A] px-3 py-2.5 font-['asans'] text-[20px] text-white transition-all duration-300 hover:bg-[#0D145B]"
+                >
+                  <span>View Profile</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- MENTOR 5: PRIYA -->
+            <article
+              class="group flex flex-col justify-between overflow-hidden rounded-2xl border border-transparent bg-[#F1F2FA] px-3 pb-3 pt-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#141E7A]/20 hover:shadow-xl"
+            >
+              <div
+                class="flex h-60 items-end justify-center overflow-hidden sm:h-64"
+              >
+                <img
+                  src="./assets/homepage/priya.png"
+                  alt="Priya Sharma"
+                  class="h-full w-full object-contain object-bottom transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div
+                class="relative z-10 -mt-8 rounded-xl bg-white p-4 transition-shadow duration-300 group-hover:shadow-lg"
+              >
+                <h3
+                  class="truncate text-sm font-bold text-gray-900 sm:text-base"
+                >
+                  Priya Sharma
+                </h3>
+
+                <p class="mb-3.5 mt-0.5 truncate text-xs text-gray-500">
+                  Machine Learning Expert
+                </p>
+
+                <a
+                  href="#faculty"
+                  data-mentor-id="sneha"
+                  class="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#141E7A] px-3 py-2.5 font-['asans'] text-[20px] text-white transition-all duration-300 hover:bg-[#0D145B]"
+                >
+                  <span>View Profile</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- pop-up modal -->
+        <div
+          id="facultyModal"
+          class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/50 px-[16px] py-[20px]"
+        >
+          <div
+            class="relative w-full max-w-[850px] max-h-[90vh] overflow-y-auto rounded-[20px] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.25)]"
+          >
+            <!-- PROFILE HEADER -->
+            <div
+              class="relative flex flex-wrap items-center bg-[#F4EFFE] px-[35px] py-[30px] max-[600px]:px-[20px]"
+            >
+              <img
+                id="modalImage"
+                src=""
+                alt="Faculty profile"
+                class="mr-[16px] w-full max-w-[110px] rounded-[14px]"
+              />
+
+              <div class="min-w-0 flex-1">
+                <div class="mb-[12px] flex flex-wrap items-center">
+                  <span
+                    id="modalCourseTag"
+                    class="mr-[12px] mb-[6px] rounded-full bg-white px-[16px] py-[8px] font-['sans'] text-[16px] text-[#131C7D]"
+                  ></span>
+
+                  <span
+                    id="modalExperience"
+                    class="mb-[6px] rounded-full bg-[#FFC107] px-[16px] py-[8px] font-['sans'] text-[16px] text-black"
+                  ></span>
+                </div>
+
+                <h3
+                  id="modalName"
+                  class="font-['slab'] text-[24px] font-semibold text-black"
+                ></h3>
+
+                <p
+                  id="modalSubject"
+                  class="mt-[4px] font-['sans'] text-[18px] text-[#131C7D]"
+                ></p>
+
+                <p
+                  id="modalQualification"
+                  class="mt-[4px] font-['sans'] text-[16px] text-[#767676]"
+                ></p>
+              </div>
+
+              <!-- X BUTTON -->
+              <button
+                type="button"
+                id="modalCross"
+                aria-label="Return to profile details"
+                class="absolute right-[20px] top-[20px] flex items-center justify-center rounded-full bg-[#E5E1ED] px-[10px] py-[6px] text-[22px] text-black transition-colors hover:bg-[#D5CEE4]"
+              >
+                &times;
+              </button>
+            </div>
+
+            <!-- PROFILE DETAILS -->
+            <div
+              id="profileDetails"
+              class="px-[35px] py-[30px] max-[600px]:px-[20px]"
+            >
+              <h4
+                class="mb-[12px] font-['sans'] text-[18px] font-medium text-black"
+              >
+                Industry Background & Biography
+              </h4>
+
+              <p
+                id="modalBio"
+                class="mb-[20px] font-['sans'] text-[16px] leading-[1.5] text-[#767676]"
+              ></p>
+
+              <h4
+                class="mb-[16px] font-['sans'] text-[18px] font-medium text-black"
+              >
+                Assigned Courses
+              </h4>
+
+              <div class="mb-[20px] flex flex-wrap">
+                <span
+                  id="modalCourseOne"
+                  class="mr-[12px] mb-[8px] rounded-full bg-[#F4EFFE] px-[16px] py-[8px] font-['sans'] text-[16px] text-[#131C7D]"
+                ></span>
+
+                <span
+                  id="modalCourseTwo"
+                  class="mb-[8px] rounded-full bg-[#F4EFFE] px-[16px] py-[8px] font-['sans'] text-[16px] text-[#131C7D]"
+                ></span>
+              </div>
+
+              <!-- OFFICE HOURS AND ADVISORY -->
+              <div class="mb-[20px] flex flex-wrap -mx-[10px]">
+                <div class="w-full px-[10px] mb-[12px] sm:w-1/2">
+                  <div
+                    class="h-full rounded-[16px] bg-[#F8FAFC] px-[16px] py-[16px]"
+                  >
+                    <h4
+                      class="mb-[12px] font-['sans'] text-[17px] text-[#131C7D]"
+                    >
+                      Weekly Office Hours
+                    </h4>
+
+                    <p class="font-['sans'] text-[16px] text-black">
+                      Tue & Thu &nbsp; • &nbsp; 6:00 PM - 8:00 PM IST
+                    </p>
+                  </div>
+                </div>
+
+                <div class="w-full px-[10px] mb-[12px] sm:w-1/2">
+                  <div
+                    class="h-full rounded-[16px] bg-[#F8FAFC] px-[16px] py-[16px]"
+                  >
+                    <h4
+                      class="mb-[12px] font-['sans'] text-[17px] text-[#131C7D]"
+                    >
+                      ML Advisory Focus
+                    </h4>
+
+                    <p class="font-['sans'] text-[16px] text-black">
+                      Core Python Lab Mastery & Assignment Consistency
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- REQUEST BUTTON -->
+              <div class="flex flex-wrap items-center">
+                <button
+                  type="button"
+                  id="requestSession"
+                  class="w-full rounded-full bg-[#131C7D] px-[24px] py-[16px] font-['sans'] text-[16px] text-white transition-all duration-300 hover:bg-[#2535B5] sm:flex-1"
+                >
+                  Request Academic Guidance Session
+                </button>
+
+                <button
+                  type="button"
+                  id="closeModal"
+                  class="mt-[10px] w-full rounded-full border border-[#D1D5DB] px-[30px] py-[16px] font-['sans'] text-[16px] text-black transition-all duration-300 hover:bg-[#F1F5F9] sm:ml-[16px] sm:mt-0 sm:w-auto"
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+
+            <!-- REQUEST SUCCESS MESSAGE -->
+            <div
+              id="requestSuccess"
+              class="hidden px-[35px] py-[30px] max-[600px]:px-[20px]"
+            >
+              <p class="mb-[20px] font-['sans'] text-[16px] text-[#767676]">
+                Your academic guidance session request has been submitted
+                successfully.
+              </p>
+
+              <div class="flex flex-wrap items-center">
+                <button
+                  type="button"
+                  class="w-full rounded-full bg-[#91E000] px-[24px] py-[16px] font-['sans'] text-[16px] text-black sm:flex-1"
+                >
+                  ✓ Session Requested
+                </button>
+
+                <button
+                  type="button"
+                  id="successClose"
+                  class="mt-[10px] w-full rounded-full border border-[#D1D5DB] px-[30px] py-[16px] font-['sans'] text-[16px] text-black hover:bg-[#F1F5F9] sm:ml-[16px] sm:mt-0 sm:w-auto"
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 5: CTA BANNER ==================== -->
+      <section id="start-learning" class="bg-[#F7D056] py-16 sm:py-20">
+        <div class="max-w-[1760px] mx-auto px-6 text-center">
+          <div
+            class="inline-flex items-center justify-center bg-white/90 text-[#141E7A] text-xs sm:text-sm font-medium px-4 py-1.5 rounded-full mb-5 shadow-sm"
+          >
+            Start Your Journey
+          </div>
+
+          <h2
+            class="font-['Roboto_Slab',serif] text-3xl sm:text-4xl lg:text-[44px] font-bold text-gray-900 mb-4"
+          >
+            Ready to Start <span class="text-[#141E7A]">Learning?</span>
+          </h2>
+
+          <p
+            class="text-sm sm:text-base text-black max-w-xl mx-auto leading-relaxed mb-8"
+          >
+            At Edu-Predict, we empower students with AI-driven learning and
+            predictive mentorship to build successful careers.
+          </p>
+
+          <a
+            href="#courses"
+            class="inline-flex items-center justify-center bg-[#141E7A] hover:bg-[#0D145B] text-white text-sm sm:text-base font-medium px-8 py-3.5 rounded-full shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5"
+          >
+            Browse all Courses
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!--  FOOTER  -->
+    <footer class="block w-full min-w-0 max-w-full bg-[#071126]">
+      <!-- FOOTER INNER CONTAINER -->
+      <div
+        class="box-border w-full max-w-[1823px] mx-auto px-[40px] max-[1023px]:px-[24px] max-[600px]:px-[16px]"
+      >
+        <!-- FOOTER MAIN ROW -->
+        <div
+          class="row !mx-0 items-start pt-[40px] pb-[68px] border-b border-[#1B293D] max-[1023px]:pb-[40px] max-[600px]:pt-[30px] max-[600px]:pb-[30px]"
+        >
+          <!-- COMPANY INFORMATION -->
+          <div
+            class="col col-28 !w-[28%] !max-w-[28%] !basis-[28%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[1023px]:mb-[30px]"
+          >
+            <a href="index.html" class="inline-block mb-[22px]">
+              <img
+                src="./assets/footer_logo.png"
+                alt="EDU-PREDICT"
+                class="block w-full max-w-[185px] h-auto max-[600px]:max-w-[160px]"
+              />
+            </a>
+
+            <p
+              class="w-full max-w-[404px] mb-[22px] font-['asans'] text-[16px] leading-[1.5] text-[#B6B6B6] max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              ABC Academy is a premier AI-enabled tech institute dedicated to
+              preparing the next generation of data scientists and developers
+              through supervised ML methodologies.
+            </p>
+
+            <a
+              href="#"
+              class="flex items-start mb-[16px] font-['asans'] text-[16px] leading-[1.5] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              <i
+                class="fa-solid fa-location-dot mr-[12px] mt-[4px] shrink-0"
+              ></i>
+              <span class="min-w-0 break-words"
+                >Sector V, Salt Lake City, Kolkata, West Bengal, India</span
+              >
+            </a>
+
+            <a
+              href="mailto:admission@abcacademy.edu"
+              class="flex items-center mb-[16px] break-all font-['asans'] text-[16px] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              <i class="fa-solid fa-envelope mr-[12px] shrink-0"></i>
+              <span>admission@abcacademy.edu</span>
+            </a>
+
+            <a
+              href="tel:+913340401234"
+              class="flex items-center font-['asans'] text-[16px] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              <i class="fa-solid fa-phone mr-[12px] shrink-0"></i>
+              +91 33 4040 1234
+            </a>
+          </div>
+
+          <!-- ACADEMIC PROGRAMS -->
+          <div
+            class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[600px]:mb-[30px]"
+          >
+            <h3
+              class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]"
+            >
+              Academic Programs
+            </h3>
+
+            <ul class="list-none">
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Python for Data Science</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Machine Learning Fundamentals</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Advanced Django Architectures</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Full Stack Web Development</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Linear Regression Deep Dive</a
+                >
+              </li>
+              <li>
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Neural Networks Workshop</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- SEO TARGETED TRACKS -->
+          <div
+            class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[600px]:mb-[30px]"
+          >
+            <h3
+              class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]"
+            >
+              SEO Targeted Tracks
+            </h3>
+
+            <ul class="list-none">
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >AI Course in Kolkata</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >ML Engineering Certification</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Best Python Institute India</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Supervised Learning Modules</a
+                >
+              </li>
+              <li>
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Career in Predictive Analytics</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- DIRECT PORTALS -->
+          <div
+            class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full"
+          >
+            <h3
+              class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]"
+            >
+              Direct Portals
+            </h3>
+
+            <ul class="list-none">
+              <li class="mb-[16px]">
+                <a
+                  href="student-dashboard.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Student Dashboard</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="faculty.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Faculty LMS Portal</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="examination.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Examination Center</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="prediction.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >ML Prediction Tool</a
+                >
+              </li>
+              <li>
+                <a
+                  href="placement.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Placement Cell</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- FOOTER COPYRIGHT -->
+        <div
+          class="row !mx-0 pt-[32px] pb-[32px] max-[600px]:pt-[22px] max-[600px]:pb-[22px]"
+        >
+          <div class="col w-full max-w-full">
+            <p
+              class="font-['asans'] text-[14px] leading-[1.6] text-[#B6B6B6] max-[600px]:text-[12px]"
+            >
+              © 2024
+              <a
+                href="index.html"
+                class="text-[#B6B6B6] hover:text-white transition-colors duration-300"
+              >
+                ABC Academy.
+              </a>
+              All rights reserved. Built with precision for the EDU-PREDICT
+              Ecosystem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!--  FACULTY PROFILE POPUP MODAL  -->
+    <div
+      id="faculty-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-mentor-name"
+      class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/50 backdrop-blur-sm p-3 sm:p-6 overflow-y-auto font-['asans',sans-serif]"
+    >
+      <div
+        class="relative w-full max-w-[780px] my-auto bg-white rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] overflow-y-auto"
+      >
+        <!-- Top Lavender Header -->
+        <div
+          class="relative bg-[#F3EFFF] px-5 py-6 sm:px-8 sm:py-8 md:px-10 md:py-9"
+        >
+          <!-- Close (×) Button -->
+          <button
+            type="button"
+            data-close-faculty-modal
+            aria-label="Close popup"
+            class="absolute top-4 right-4 sm:top-6 sm:right-6 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-black/10 hover:bg-black/20 text-gray-900 flex items-center justify-center transition-colors duration-200 cursor-pointer"
+          >
+            <svg
+              class="w-4 h-4 sm:w-5 sm:h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+
+          <!-- Profile Header Row -->
+          <div
+            class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 pr-10 sm:pr-12"
+          >
+            <div
+              class="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-2xl bg-[#1E53D6] overflow-hidden shrink-0 shadow-sm"
+            >
+              <img
+                id="modal-mentor-image"
+                src="./assets/homepage/arindam.png"
+                alt="Mentor Portrait"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-2 sm:gap-2.5 mb-2.5">
+                <span
+                  id="modal-mentor-tag"
+                  class="bg-white text-[#141E7A] text-xs sm:text-sm font-medium px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full shadow-sm"
+                >
+                  Python &amp; Django
+                </span>
+                <span
+                  id="modal-mentor-exp"
+                  class="bg-[#FFC800] text-[#141E7A] text-xs sm:text-sm font-medium px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full"
+                >
+                  16 yrs exp
+                </span>
+              </div>
+
+              <h2
+                id="modal-mentor-name"
+                class="font-['Roboto_Slab',serif] text-xl sm:text-2xl md:text-[28px] font-bold text-black leading-snug"
+              >
+                Arindam Chatterjee
+              </h2>
+
+              <p
+                id="modal-mentor-role"
+                class="text-sm sm:text-base font-medium text-[#141E7A] mt-0.5"
+              >
+                Python Programming Lead
+              </p>
+
+              <p
+                id="modal-mentor-degree"
+                class="text-xs sm:text-sm text-gray-500 mt-1 leading-relaxed"
+              >
+                M.Tech in Computer Science, Ex-Senior Principal Architect
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal Body -->
+        <div
+          class="bg-white px-5 py-6 sm:px-8 sm:py-8 md:px-10 md:py-9 space-y-6"
+        >
+          <!-- Biography -->
+          <div>
+            <h3 class="text-sm sm:text-base font-medium text-black mb-2">
+              Industry Background &amp; Biography
+            </h3>
+            <p
+              id="modal-mentor-bio"
+              class="text-xs sm:text-sm md:text-base text-gray-500 leading-relaxed"
+            ></p>
+          </div>
+
+          <!-- Assigned Courses -->
+          <div>
+            <h3 class="text-sm sm:text-base font-medium text-black mb-3">
+              Assigned Courses
+            </h3>
+            <div
+              id="modal-mentor-courses"
+              class="flex flex-wrap items-center gap-2.5 sm:gap-3"
+            ></div>
+          </div>
+
+          <!-- Info Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div
+              class="bg-[#F6F8FC] rounded-2xl p-5 border border-transparent hover:border-[#141E7A]/15 hover:shadow-md transition-all duration-300"
+            >
+              <h4 class="text-sm sm:text-base font-medium text-[#141E7A] mb-3">
+                Weekly Office Hours
+              </h4>
+              <div
+                class="flex items-start gap-2.5 text-sm sm:text-base text-black"
+              >
+                <span id="modal-mentor-days" class="shrink-0"></span>
+                <span aria-hidden="true" class="font-bold">&bull;</span>
+                <span id="modal-mentor-time" class="leading-snug"></span>
+              </div>
+            </div>
+
+            <div
+              class="bg-[#F6F8FC] rounded-2xl p-5 border border-transparent hover:border-[#141E7A]/15 hover:shadow-md transition-all duration-300"
+            >
+              <h4 class="text-sm sm:text-base font-medium text-[#141E7A] mb-3">
+                ML Advisory Focus
+              </h4>
+              <p
+                id="modal-mentor-focus"
+                class="text-sm sm:text-base text-black leading-snug"
+              ></p>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div
+            class="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4"
+          >
+            <!-- Blue Button -->
+            <button
+              id="modal-request-btn"
+              type="button"
+              class="flex-1 bg-[#111C7E] hover:bg-[#0D145B] text-white text-sm sm:text-base font-medium py-3.5 px-6 rounded-full inline-flex items-center justify-center gap-2 shadow-sm hover:shadow-md transition-all duration-300 cursor-pointer"
+            >
+              Request Academic Guidance Session
+            </button>
+
+            <!-- Green Button (Permanent after click) -->
+            <button
+              id="modal-requested-btn"
+              type="button"
+              class="hidden flex-1 bg-[#97E100] hover:bg-[#86C900] text-black text-sm sm:text-base font-medium py-3.5 px-6 rounded-full items-center justify-center gap-2 shadow-sm transition-all duration-300 cursor-default"
+            >
+              <svg
+                class="w-4 h-4 sm:w-5 sm:h-5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M5 13l4 4L19 7"
+                />
+              </svg>
+              <span>Session Requested</span>
+            </button>
+
+            <!-- Close Button -->
+            <button
+              type="button"
+              data-close-faculty-modal
+              class="bg-white hover:bg-gray-50 text-black text-sm sm:text-base font-medium py-3.5 px-10 rounded-full border border-gray-300 hover:border-gray-400 transition-colors duration-200 cursor-pointer"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/faculty-page.js"></script>
   </body>
 </html>

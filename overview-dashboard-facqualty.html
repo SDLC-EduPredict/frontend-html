@@ -1,0 +1,1183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faculty Dashboard | EDU-PREDICT</title>
+
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body class="bg-[#F8FAFC]">
+    <!-- HEADER -->
+    <header
+      class="fixed left-0 top-0 z-[1000] flex min-h-[89px] w-full flex-nowrap items-center justify-between border-b border-[#E5E7EB] bg-white px-[28px] py-[20px] max-[1024px]:px-[14px] max-[767px]:min-h-[65px] max-[767px]:py-[10px] max-[480px]:px-[8px]"
+    >
+      <!-- LEFT SIDE -->
+      <div class="flex min-w-0 shrink items-center">
+        <!-- MOBILE MENU -->
+        <button
+          type="button"
+          id="menuBtn"
+          aria-label="Open sidebar"
+          class="mr-[12px] hidden shrink-0 text-[19px] text-[#151B73] max-[767px]:block"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- LOGO -->
+        <a
+          href="faculty-dashboard.html"
+          class="mr-[50px] block shrink-0 max-[1200px]:mr-[24px] max-[1024px]:mr-[12px] max-[767px]:hidden"
+        >
+          <img
+            src="./assets/overview-dash-std-img/logo.png"
+            alt="EDU-PREDICT"
+            class="block h-auto w-full max-w-[305px] max-[1200px]:max-w-[220px] max-[1024px]:max-w-[160px]"
+          />
+        </a>
+
+        <!-- PAGE TITLE -->
+        <h1
+          class="min-w-0 flex-1 overflow-hidden text-ellipsis whitespace-nowrap font-['sans'] text-[20px] font-bold text-black max-[1200px]:text-[18px] max-[1024px]:text-[15px] max-[767px]:text-[14px] max-[480px]:text-[12px]"
+        >
+          Overview Dashboard
+        </h1>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="flex shrink-0 items-center">
+        <!-- NOTIFICATION -->
+        <a
+          href="faculty-notifications.html"
+          aria-label="Notifications"
+          class="mr-[20px] inline-flex min-h-[48px] min-w-[48px] items-center justify-center rounded-[6px] bg-[#F3F0FF] p-[14px] text-[20px] text-black hover:bg-[#E8E3FF] max-[1024px]:mr-[10px] max-[1024px]:min-h-[40px] max-[1024px]:min-w-[40px] max-[1024px]:p-[10px] max-[480px]:mr-[6px] max-[480px]:min-h-[32px] max-[480px]:min-w-[32px] max-[480px]:p-[7px]"
+        >
+          <i class="fa-solid fa-bell"></i>
+        </a>
+
+        <!-- FACULTY PROFILE -->
+        <a
+          href="faculty-profile.html"
+          class="mr-[20px] flex shrink-0 items-center rounded-full bg-[#F3F0FF] px-[6px] py-[3px] max-[1024px]:mr-[10px] max-[480px]:mr-[6px]"
+        >
+          <span
+            class="mr-[10px] inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full bg-[#151B73] px-[10px] py-[10px] font-['sans'] text-[16px] font-bold text-white max-[1024px]:mr-[6px] max-[1024px]:min-h-[36px] max-[1024px]:min-w-[36px] max-[1024px]:text-[13px] max-[480px]:min-h-[28px] max-[480px]:min-w-[28px] max-[480px]:text-[10px]"
+          >
+            AC
+          </span>
+
+          <span class="flex flex-col whitespace-nowrap">
+            <span
+              class="font-['sans'] text-[16px] font-bold text-black max-[1024px]:text-[13px] max-[480px]:text-[10px]"
+            >
+              Arindam Chatterjee
+            </span>
+
+            <span
+              class="font-['asans'] text-[14px] text-[#4B4B4B] max-[1024px]:text-[11px] max-[480px]:text-[9px]"
+            >
+              Faculty Lead
+            </span>
+          </span>
+        </a>
+
+        <!-- LOGOUT -->
+        <a
+          href="login-Page.html"
+          class="inline-flex shrink-0 items-center rounded-full border border-[#FF8B8B] px-[16px] py-[10px] font-['asans'] text-[20px] text-[#EF4444] transition-colors hover:bg-[#FFF1F1] max-[1024px]:px-[10px] max-[1024px]:py-[7px] max-[1024px]:text-[14px] max-[480px]:px-[7px] max-[480px]:py-[6px] max-[480px]:text-[10px]"
+        >
+          <i
+            class="fa-solid fa-arrow-right-from-bracket mr-[12px] text-[24px] max-[1024px]:mr-[6px] max-[1024px]:text-[17px] max-[480px]:mr-[4px] max-[480px]:text-[12px]"
+          ></i>
+          Logout
+        </a>
+      </div>
+    </header>
+
+    <!-- FACULTY SIDEBAR -->
+
+    <aside
+      id="sidebar"
+      class="fixed left-0 top-[125px] bottom-0 z-[950] flex w-full max-w-[305px] -translate-x-full flex-col overflow-y-auto border-r border-[#E5E7EB] bg-white px-[14px] pt-[12px] pb-[20px] transition-transform duration-300 ease-in-out min-[768px]:translate-x-0"
+    >
+      <!-- MOBILE LOGO AND CLOSE BUTTON -->
+      <div
+        class="mb-[20px] flex items-center justify-between min-[768px]:hidden"
+      >
+        <a href="faculty-dashboard.html" class="block max-w-[180px]">
+          <img
+            src="./assets/overview-dash-std-img/logo.png"
+            alt="EDU-PREDICT"
+            class="block h-auto w-full"
+          />
+        </a>
+
+        <button
+          type="button"
+          id="closeSidebar"
+          aria-label="Close sidebar"
+          class="flex items-center justify-center rounded-full bg-[#F3F0FF] px-[10px] py-[8px] text-[20px] text-[#151B73]"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- FACULTY PROFILE -->
+      <div
+        class="mb-[20px] flex w-full shrink-0 items-center rounded-[12px] bg-[#F3F0FF] px-[10px] py-[10px]"
+      >
+        <span
+          class="mr-[12px] inline-flex shrink-0 items-center justify-center rounded-full bg-[#151B73] px-[12px] py-[11px] font-['sans'] text-[16px] font-bold text-white"
+        >
+          AC
+        </span>
+
+        <div class="min-w-0">
+          <p
+            class="font-['sans'] text-[16px] font-bold leading-tight text-[#1E293B]"
+          >
+            Arindam Chatterjee
+          </p>
+
+          <p class="whitespace-nowrap font-['asans'] text-[12px] text-black">
+            Python Programming Lead
+          </p>
+        </div>
+      </div>
+
+      <nav class="w-full">
+        <!-- FACULTY WORKSPACE -->
+        <p
+          class="mb-[20px] px-[8px] font-['sans'] text-[16px] font-bold uppercase text-[#64748B]"
+        >
+          Faculty Workspace
+        </p>
+
+        <ul class="flex flex-col">
+          <li class="mb-[12px]">
+            <a
+              href="overview-dashboard-facqualty.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i
+                class="fa-solid fa-table-cells-large mr-[14px] text-[24px]"
+              ></i>
+              <span class="whitespace-nowrap">Overview Dashboard</span>
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="my-batches-dash-faculty.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-book-open mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">My Batches</span>
+              <span class="ml-[12px] text-[14px]">2</span>
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="student-attend-dash-faculty.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-calendar-days mr-[14px] text-[24px]"></i>
+              <span>Student Attendance</span>
+              <span
+                class="ml-[12px] font-['sans'] text-[14px] font-semibold text-[#84CC16]"
+                >88%</span
+              >
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="assignment-dash-faculty.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-clipboard-list mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">Assignments</span>
+              <span
+                class="ml-[12px] rounded-full bg-[#FFF0D6] px-[10px] py-[4px] font-['asans'] text-[12px] text-[#D97706]"
+                >4</span
+              >
+            </a>
+          </li>
+
+          <li class="mb-[28px]">
+            <a
+              href="assessments-marks.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i
+                class="fa-solid fa-file-circle-check mr-[14px] text-[24px]"
+              ></i>
+              <span>Assessments &amp; Marks</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- INTELLIGENCE & ACCOUNT -->
+        <p
+          class="mb-[20px] px-[8px] font-['sans'] text-[16px] font-bold uppercase text-[#64748B]"
+        >
+          Intelligence &amp; Account
+        </p>
+
+        <ul class="flex flex-col">
+          <li class="mb-[12px]">
+            <a
+              href="predictor.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-chart-line mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">ML Score Predictor</span>
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="faculty-notifications.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-bell mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">Notifications</span>
+              <span
+                class="ml-[12px] rounded-full bg-[#EDE9FE] px-[10px] py-[4px] font-['asans'] text-[12px] text-[#6C63FF]"
+                >3</span
+              >
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="faculty-profile.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-user-graduate mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">Faculty Profile</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- MOBILE OVERLAY -->
+    <div
+      id="sidebarOverlay"
+      class="fixed inset-0 z-[900] hidden bg-black/40 min-[768px]:hidden"
+    ></div>
+
+    <!-- MAIN DASHBOARD -->
+
+    <main
+      class="ml-0 min-h-screen w-full bg-[#F8FAFC] px-[28px] pb-[40px] pt-[105px] md:ml-[305px] md:w-[calc(100%-305px)] max-[1024px]:px-[20px] max-[767px]:px-[14px] max-[480px]:px-[10px]"
+    >
+      <!-- welcome-section -->
+
+      <section
+        class="mb-[32px] w-full min-w-0 border-b border-[#8b8585] pb-[20px] pt-[28px]"
+      >
+        <div
+          class="flex w-full min-w-0 items-start justify-between max-[767px]:flex-wrap"
+        >
+          <!-- LEFT CONTENT -->
+          <div class="min-w-0 max-w-full">
+            <!-- FACULTY ACADEMIC PORTAL -->
+            <div
+              class="mb-[16px] inline-flex max-w-full items-center rounded-full bg-[#F4EFFE] px-[16px] py-[9px] font-['asans'] text-[20px] font-normal text-[#131C7D] max-[1024px]:text-[18px] max-[767px]:text-[16px] max-[480px]:px-[12px] max-[480px]:py-[7px] max-[480px]:text-[14px]"
+            >
+              <i
+                class="fa-solid fa-graduation-cap mr-[12px] shrink-0 text-[24px] max-[767px]:text-[20px] max-[480px]:mr-[8px] max-[480px]:text-[18px]"
+              ></i>
+
+              <span class="truncate">
+                Academic Instruction &amp; Mentorship
+              </span>
+            </div>
+
+            <!-- WELCOME HEADING -->
+            <h2
+              class="mb-[2px] break-words font-['sans'] text-[32px] font-bold text-black max-[1024px]:text-[28px] max-[767px]:text-[26px] max-[480px]:text-[22px] max-[360px]:text-[20px]"
+            >
+              Good Afternoon, Prof. Arindam Chatterjee 👋
+            </h2>
+
+            <!-- DATE -->
+            <p
+              id="facultyDate"
+              class="font-['asans'] text-[20px] font-normal text-[#4B4B4B] max-[1024px]:text-[18px] max-[767px]:text-[16px] max-[480px]:text-[14px]"
+            >
+              Saturday, November 21, 2026
+            </p>
+          </div>
+
+          <!-- RIGHT CONTENT: ACTION BUTTONS -->
+          <div
+            class="ml-[16px] mt-[20px] flex shrink-0 flex-wrap items-center max-[767px]:ml-0 max-[767px]:mt-[16px]"
+          >
+            <!-- TAKE ATTENDANCE BUTTON -->
+            <a
+              href="student-attendance.html"
+              class="mr-[12px] inline-flex items-center justify-center whitespace-nowrap rounded-full border border-[#D1D5DB] bg-white px-[16px] py-[10px] font-['asans'] text-[16px] font-normal text-[#131C7D] transition-all duration-300 hover:-translate-y-[2px] hover:border-[#151B73] hover:bg-[#F4EFFE] hover:shadow-md max-[1024px]:px-[14px] max-[1024px]:py-[10px] max-[767px]:text-[14px] max-[480px]:mr-[8px] max-[480px]:px-[12px] max-[480px]:py-[9px] max-[480px]:text-[12px]"
+            >
+              Take Attendance
+            </a>
+
+            <!-- CREATE ASSIGNMENT BUTTON -->
+            <a
+              href="#"
+              id="openAssignmentModal"
+              class="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-[#151B73] px-[16px] py-[10px] font-['asans'] text-[16px] font-normal text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-lg max-[1024px]:px-[14px] max-[1024px]:py-[10px] max-[767px]:text-[14px] max-[480px]:px-[12px] max-[480px]:py-[9px] max-[480px]:text-[12px]"
+            >
+              <i class="fa-solid fa-plus mr-[8px] max-w-[16px]"></i>
+              Create Assignment
+            </a>
+          </div>
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="mt-[18px] w-full">
+          <div
+            class="flex w-full max-w-[414px] items-center rounded-full border border-[#E5E7EB] bg-white px-[16px] py-[13px] transition-all duration-300 focus-within:border-[#151B73] focus-within:shadow-sm"
+          >
+            <i
+              class="fa-solid fa-magnifying-glass mr-[12px] shrink-0 text-[16px] text-[#94A3B8]"
+            ></i>
+
+            <input
+              type="text"
+              placeholder="Search..."
+              class="w-full min-w-0 bg-transparent font-['asans'] text-[15px] font-normal text-[#334155] outline-none placeholder:text-[#94A3B8]"
+            />
+          </div>
+        </div>
+
+        <!-- popup sms for assignment -->
+        <div
+          id="assignmentModal"
+          class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/40 px-[16px] py-[20px]"
+        >
+          <!-- MODAL BOX -->
+          <div
+            class="relative max-h-[90vh] w-full max-w-[435px] overflow-y-auto rounded-[14px] bg-white p-[24px] shadow-xl max-[480px]:p-[16px]"
+          >
+            <!-- MODAL HEADING -->
+            <div class="mb-[16px] flex items-center justify-between">
+              <h2 class="font-['sans'] text-[18px] font-bold text-[#0B0D2C]">
+                Create New Assignment
+              </h2>
+
+              <!-- CLOSE CROSS BUTTON -->
+              <button
+                id="closeAssignmentModal"
+                type="button"
+                aria-label="Close modal"
+                class="flex h-[24px] w-[24px] shrink-0 items-center justify-center rounded-full bg-[#F1F5F9] text-[18px] text-[#475569] transition-colors hover:bg-[#E2E8F0]"
+              >
+                &times;
+              </button>
+            </div>
+
+            <!-- ASSIGNMENT FORM -->
+            <form id="assignmentForm">
+              <!-- ASSIGNMENT TITLE -->
+              <div class="mb-[12px]">
+                <label
+                  for="assignmentTitle"
+                  class="mb-[6px] block font-['asans'] text-[13px] font-normal text-[#0B0D2C]"
+                >
+                  Assignment Title
+                </label>
+
+                <input
+                  type="text"
+                  id="assignmentTitle"
+                  name="assignmentTitle"
+                  placeholder="e.g., Lab #05: Custom Python Decorators & Context M..."
+                  required
+                  class="h-[42px] w-full rounded-[9px] border border-[#E5E7EB] bg-[#F8FAFC] px-[13px] font-['asans'] text-[13px] text-[#0B0D2C] outline-none transition-all placeholder:text-[#64748B] focus:border-[#151B73]"
+                />
+              </div>
+
+              <!-- COURSE AND BATCH -->
+              <div class="mb-[12px]">
+                <label
+                  for="targetBatch"
+                  class="mb-[6px] block font-['asans'] text-[13px] font-normal text-[#0B0D2C]"
+                >
+                  Target Course &amp; Batch
+                </label>
+
+                <select
+                  id="targetBatch"
+                  name="targetBatch"
+                  required
+                  class="h-[42px] w-full rounded-[9px] border border-[#E5E7EB] bg-[#F8FAFC] px-[13px] font-['asans'] text-[13px] text-[#475569] outline-none transition-all focus:border-[#151B73]"
+                >
+                  <option value="">Select Course &amp; Batch</option>
+                  <option value="Advanced Python & OOP — Batch B">
+                    Advanced Python &amp; OOP — Batch B
+                  </option>
+                  <option value="Python Programming — Batch A">
+                    Python Programming — Batch A
+                  </option>
+                </select>
+              </div>
+
+              <!-- DUE DATE -->
+              <div class="mb-[12px]">
+                <label
+                  for="dueDate"
+                  class="mb-[6px] block font-['asans'] text-[13px] font-normal text-[#0B0D2C]"
+                >
+                  Due Date
+                </label>
+
+                <input
+                  type="date"
+                  id="dueDate"
+                  name="dueDate"
+                  required
+                  class="h-[42px] w-full rounded-[9px] border border-[#E5E7EB] bg-[#F8FAFC] px-[13px] font-['asans'] text-[13px] text-[#475569] outline-none transition-all focus:border-[#151B73]"
+                />
+              </div>
+
+              <!-- FORM BUTTONS -->
+              <div class="mt-[12px] flex flex-wrap items-center justify-end">
+                <!-- CANCEL ANCHOR -->
+                <a
+                  href="#"
+                  id="cancelAssignment"
+                  class="mr-[12px] inline-flex items-center justify-center rounded-full bg-[#F1F5F9] px-[14px] py-[9px] font-['asans'] text-[12px] font-medium text-[#475569] transition-colors hover:bg-[#E2E8F0]"
+                >
+                  Cancel
+                </a>
+
+                <!-- PUBLISH ANCHOR -->
+                <a
+                  href="#"
+                  id="publishAssignment"
+                  class="inline-flex items-center justify-center rounded-full bg-[#151B73] px-[16px] py-[9px] font-['asans'] text-[12px] font-medium text-white transition-all duration-300 hover:bg-[#252D9A]"
+                >
+                  Publish Assignment
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUMMARY CARDS -->
+
+      <section class="mb-[32px] w-full min-w-0 max-w-full overflow-x-clip">
+        <div class="row !mx-0 items-stretch">
+          <!-- CARD 1: ASSIGNED COURSES -->
+          <div
+            class="col col-25 !mb-[24px] !px-[8px] !min-w-0 w-1/4 max-w-1/4 basis-1/4 max-[1024px]:!w-1/2 max-[1024px]:!max-w-1/2 max-[1024px]:!basis-1/2 max-[480px]:!w-full max-[480px]:!max-w-full max-[480px]:!basis-full"
+          >
+            <div
+              class="mx-auto h-full w-full max-w-[370px] rounded-[16px] border border-[#131C7D] bg-white p-[15px] shadow-sm transition-all duration-300 ease-out hover:shadow-xl hover:[transform:perspective(1000px)_rotateX(3deg)_rotateY(-3deg)_translateY(-6px)]"
+            >
+              <div class="mb-[8px] flex items-center justify-between">
+                <p class="font-['sans'] text-[16px] font-bold text-[#4B5563]">
+                  ASSIGNED COURSES
+                </p>
+
+                <span
+                  class="inline-flex items-center justify-center rounded-[10px] bg-[#EEF0FF] p-[15px] text-[#131C7D]"
+                >
+                  <i class="fa-solid fa-book-open text-[24px]"></i>
+                </span>
+              </div>
+
+              <h3
+                class="mb-[20px] font-['sans'] text-[26px] font-bold text-black max-[480px]:text-[22px]"
+              >
+                2 Active
+              </h3>
+
+              <p class="font-['asans'] text-[14px] text-[#4B4B4B]">
+                Batch A &amp; Batch B Python Tracks
+              </p>
+            </div>
+          </div>
+
+          <!-- CARD 2: ENROLLED STUDENTS -->
+          <div
+            class="col col-25 !mb-[24px] !px-[8px] !min-w-0 w-1/4 max-w-1/4 basis-1/4 max-[1024px]:!w-1/2 max-[1024px]:!max-w-1/2 max-[1024px]:!basis-1/2 max-[480px]:!w-full max-[480px]:!max-w-full max-[480px]:!basis-full"
+          >
+            <div
+              class="mx-auto h-full w-full max-w-[370px] rounded-[16px] border border-[#65A30D] bg-white p-[15px] shadow-sm transition-all duration-300 ease-out hover:shadow-xl hover:[transform:perspective(1000px)_rotateX(3deg)_rotateY(-3deg)_translateY(-6px)]"
+            >
+              <div class="mb-[8px] flex items-center justify-between">
+                <p class="font-['sans'] text-[16px] font-bold text-[#4B5563]">
+                  ENROLLED STUDENTS
+                </p>
+
+                <span
+                  class="inline-flex items-center justify-center rounded-[10px] bg-[#ECFCCB] p-[15px] text-[#65A30D]"
+                >
+                  <i class="fa-solid fa-users text-[24px]"></i>
+                </span>
+              </div>
+
+              <h3
+                class="mb-[20px] font-['sans'] text-[26px] font-bold text-black max-[480px]:text-[22px]"
+              >
+                64 Students
+              </h3>
+
+              <p class="font-['asans'] text-[14px] text-[#4B4B4B]">
+                38 in Batch A • 26 in Batch B
+              </p>
+            </div>
+          </div>
+
+          <!-- CARD 3: AVERAGE ATTENDANCE -->
+          <div
+            class="col col-25 !mb-[24px] !px-[8px] !min-w-0 w-1/4 max-w-1/4 basis-1/4 max-[1024px]:!w-1/2 max-[1024px]:!max-w-1/2 max-[1024px]:!basis-1/2 max-[480px]:!w-full max-[480px]:!max-w-full max-[480px]:!basis-full"
+          >
+            <div
+              class="mx-auto h-full w-full max-w-[370px] rounded-[16px] border border-[#B45309] bg-white p-[15px] shadow-sm transition-all duration-300 ease-out hover:shadow-xl hover:[transform:perspective(1000px)_rotateX(3deg)_rotateY(-3deg)_translateY(-6px)]"
+            >
+              <div class="mb-[8px] flex items-center justify-between">
+                <p class="font-['sans'] text-[16px] font-bold text-[#4B5563]">
+                  AVG. ATTENDANCE
+                </p>
+
+                <span
+                  class="inline-flex items-center justify-center rounded-[10px] bg-[#FEF3C7] p-[15px] text-[#B45309]"
+                >
+                  <i class="fa-regular fa-calendar-check text-[24px]"></i>
+                </span>
+              </div>
+
+              <div class="mb-[20px] flex flex-wrap items-center">
+                <h3
+                  class="mr-[12px] font-['sans'] text-[26px] font-bold text-black"
+                >
+                  89%
+                </h3>
+
+                <span
+                  class="rounded-full bg-[#ECFCCB] px-[10px] py-[4px] font-['asans'] text-[12px] font-semibold text-[#65A30D]"
+                >
+                  Healthy
+                </span>
+              </div>
+
+              <p class="font-['asans'] text-[14px] text-[#4B4B4B]">
+                Across both active Python batches
+              </p>
+            </div>
+          </div>
+
+          <!-- CARD 4: GRADING QUEUE -->
+          <div
+            class="col col-25 !mb-[24px] !px-[8px] !min-w-0 w-1/4 max-w-1/4 basis-1/4 max-[1024px]:!w-1/2 max-[1024px]:!max-w-1/2 max-[1024px]:!basis-1/2 max-[480px]:!w-full max-[480px]:!max-w-full max-[480px]:!basis-full"
+          >
+            <div
+              class="mx-auto h-full w-full max-w-[370px] rounded-[16px] border border-[#000000] bg-white p-[15px] shadow-sm transition-all duration-300 ease-out hover:shadow-xl hover:[transform:perspective(1000px)_rotateX(3deg)_rotateY(-3deg)_translateY(-6px)]"
+            >
+              <div class="mb-[8px] flex items-center justify-between">
+                <p class="font-['sans'] text-[16px] font-bold text-[#4B5563]">
+                  GRADING QUEUE
+                </p>
+
+                <span
+                  class="inline-flex items-center justify-center rounded-[10px] bg-[#F3F0FF] p-[15px] text-black"
+                >
+                  <i class="fa-regular fa-clock text-[24px]"></i>
+                </span>
+              </div>
+
+              <div class="mb-[20px] flex flex-wrap items-center">
+                <h3
+                  class="mr-[12px] font-['sans'] text-[26px] font-bold text-black"
+                >
+                  4 Pending
+                </h3>
+
+                <span
+                  class="rounded-full bg-[#FEF3C7] px-[10px] py-[4px] font-['asans'] text-[12px] font-semibold text-[#B45309]"
+                >
+                  Needs Review
+                </span>
+              </div>
+
+              <p class="font-['asans'] text-[14px] text-[#4B4B4B]">
+                3 quizzes &amp; 1 lab evaluation pending
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COURSES AND RECENT SUBMISSIONS -->
+
+      <section class="mb-[32px] w-full min-w-0 max-w-full overflow-x-clip">
+        <div class="row">
+          <div
+            class="col col-54 !mb-[32px] min-w-0 max-[1024px]:!w-full max-[1024px]:!max-w-full max-[1024px]:!basis-full"
+          >
+            <div
+              class="w-full min-w-0 rounded-[14px] border border-[#E5E7EB] bg-white pl-8 pr-8 max-[480px]:p-[14px]"
+            >
+              <!-- SECTION HEADING -->
+              <div
+                class="mb-[32px] pt-[32px] flex flex-wrap items-center justify-between"
+              >
+                <div class="min-w-0">
+                  <h2
+                    class="font-['sans'] text-[26px] font-bold text-[#0B0D2C] max-[480px]:text-[18px]"
+                  >
+                    Assigned Courses &amp; Batches
+                  </h2>
+
+                  <p
+                    class="pt-[4px] font-['asans'] font-normal text-[20px] text-[#64748B]"
+                  >
+                    Live syllabus completion and quick batch actions
+                  </p>
+                </div>
+
+                <a
+                  href="batches.html"
+                  class="font-['asans'] font-normal text-[20px] text-[#151B73] underline transition-colors hover:text-[#5038F5]"
+                >
+                  Manage All
+                </a>
+              </div>
+
+              <!-- BATCH CARDS WRAPPER -->
+              <div
+                class="[&:has(.batch-card:hover)_.batch-card:not(:hover)]:border-[#E5E7EB]"
+              >
+                <!-- BATCH A -->
+                <div
+                  class="batch-card mb-[32px] min-w-0 rounded-[12px] border border-[#131C7D] bg-[#F8FAFC] p-[32px] transition-all duration-300 hover:-translate-y-[3px] hover:border-[#131C7D] hover:shadow-lg max-[480px]:p-[12px]"
+                >
+                  <!-- BATCH LABEL -->
+                  <div class="mb-[12px] flex flex-wrap items-center">
+                    <span
+                      class="mr-[12px] rounded-full bg-[#EDEBFF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                    >
+                      BATCH A
+                    </span>
+
+                    <span
+                      class="font-['asans'] font-normal text-[16px] text-[#4B4B4B]"
+                    >
+                      38 Students
+                    </span>
+                  </div>
+
+                  <!-- BATCH DETAILS AND BUTTONS -->
+                  <div class="flex flex-wrap items-center justify-between">
+                    <!-- COURSE DETAILS -->
+                    <div class="min-w-0 flex-[1_1_220px]">
+                      <h3
+                        class="mb-1 break-words font-['sans'] text-[20px] font-bold text-[#0B0D2C]"
+                      >
+                        Python Programming
+                      </h3>
+
+                      <p
+                        class="mb-[16px] font-['asans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        Mon, Wed, Sat • 10:30 AM
+                      </p>
+                    </div>
+
+                    <!-- ACTION BUTTONS -->
+                    <div
+                      class="flex shrink-0 items-center max-[480px]:mt-[8px]"
+                    >
+                      <a
+                        href="my-batches-dash-faculty.html"
+                        class="mr-[16px] inline-flex items-center justify-center rounded-full border border-[#D1D5DB] bg-white px-[16px] py-[10px] font-['asans'] text-[20px] text-[#131C7D] transition-all duration-300 hover:border-[#151B73] hover:bg-[#F3F0FF] hover:shadow-sm max-[480px]:mr-[8px] max-[480px]:px-[12px] max-[480px]:py-[8px] max-[480px]:text-[15px]"
+                      >
+                        Syllabus
+                      </a>
+
+                      <a
+                        href="student-attendance.html"
+                        class="inline-flex items-center justify-center rounded-full bg-[#151B73] px-[16px] py-[10px] font-['asans'] text-[20px] text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md max-[480px]:px-[12px] max-[480px]:py-[8px] max-[480px]:text-[15px]"
+                      >
+                        Attendance
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- PROGRESS -->
+                  <div class="mb-[11px] flex items-center justify-between">
+                    <span
+                      class="font-['asans'] text-[16px] font-normal text-[#4B4B4B]"
+                    >
+                      Syllabus Progress (4/6 Modules)
+                    </span>
+
+                    <span
+                      class="font-['sans'] text-[16px] font-bold text-[#131C7D]"
+                    >
+                      67 %
+                    </span>
+                  </div>
+
+                  <!-- PROGRESS BAR -->
+                  <div
+                    class="h-[10px] w-full overflow-hidden rounded-full bg-[#E5E7EB]"
+                  >
+                    <div class="h-full w-[67%] rounded-full bg-[#151B73]"></div>
+                  </div>
+                </div>
+
+                <!-- BATCH B -->
+                <div
+                  class="batch-card mb-[32px] min-w-0 rounded-[12px] border border-[#E5E7EB] bg-[#F8FAFC] p-[32px] transition-all duration-300 hover:-translate-y-[3px] hover:border-[#131C7D] hover:shadow-lg max-[480px]:p-[12px]"
+                >
+                  <!-- BATCH LABEL -->
+                  <div class="mb-[12px] flex flex-wrap items-center">
+                    <span
+                      class="mr-[12px] rounded-full bg-[#EDEBFF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                    >
+                      BATCH B
+                    </span>
+
+                    <span
+                      class="font-['asans'] font-normal text-[16px] text-[#4B4B4B]"
+                    >
+                      26 Students
+                    </span>
+                  </div>
+
+                  <!-- BATCH DETAILS AND BUTTONS -->
+                  <div class="flex flex-wrap items-center justify-between">
+                    <!-- COURSE DETAILS -->
+                    <div class="min-w-0 flex-[1_1_220px]">
+                      <h3
+                        class="mb-1 break-words font-['sans'] text-[20px] font-bold text-[#0B0D2C]"
+                      >
+                        Advanced Python &amp; OOP
+                      </h3>
+
+                      <p
+                        class="mb-[16px] font-['asans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        Tue, Thu, Sat • 06:00 PM
+                      </p>
+                    </div>
+
+                    <!-- ACTION BUTTONS -->
+                    <div
+                      class="flex shrink-0 items-center max-[480px]:mt-[8px]"
+                    >
+                      <a
+                        href="my-batches-dash-faculty.html"
+                        class="mr-[16px] inline-flex shrink-0 items-center justify-center rounded-full border border-[#D1D5DB] bg-white px-[16px] py-[10px] font-['asans'] text-[20px] text-[#131C7D] transition-all duration-300 hover:border-[#151B73] hover:bg-[#F3F0FF] hover:shadow-sm max-[480px]:mr-[8px] max-[480px]:px-[12px] max-[480px]:py-[8px] max-[480px]:text-[15px]"
+                      >
+                        Syllabus
+                      </a>
+
+                      <a
+                        href="student-attendance.html"
+                        class="inline-flex shrink-0 items-center justify-center rounded-full bg-[#151B73] px-[16px] py-[10px] font-['asans'] text-[20px] text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md max-[480px]:px-[12px] max-[480px]:py-[8px] max-[480px]:text-[15px]"
+                      >
+                        Attendance
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- PROGRESS -->
+                  <div class="mb-[11px] flex items-center justify-between">
+                    <span
+                      class="font-['asans'] text-[16px] font-normal text-[#4B4B4B]"
+                    >
+                      Syllabus Progress (3/6 Modules)
+                    </span>
+
+                    <span
+                      class="font-['sans'] text-[16px] font-bold text-[#131C7D]"
+                    >
+                      50 %
+                    </span>
+                  </div>
+
+                  <!-- PROGRESS BAR -->
+                  <div
+                    class="h-[10px] w-full overflow-hidden rounded-full bg-[#E5E7EB]"
+                  >
+                    <div class="h-full w-1/2 rounded-full bg-[#151B73]"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col col-46 !mb-[24px] max-[1024px]:!w-full max-[1024px]:!max-w-full max-[1024px]:!basis-full"
+          >
+            <!-- RECENT STUDENT SUBMISSION -->
+            <div
+              class="mb-[20px] w-full rounded-[14px] border border-[#E5E7EB] bg-white p-[20px] max-[480px]:p-[14px]"
+            >
+              <!-- HEADING -->
+              <div
+                class="mb-[20px] flex flex-wrap items-center justify-between"
+              >
+                <h2
+                  class="font-['sans'] text-[26px] font-bold text-[#0B0D2C] max-[480px]:text-[18px]"
+                >
+                  Recent Student Submission
+                </h2>
+
+                <a
+                  href="assessments-marks.html"
+                  class="font-['asans'] text-[20px] font-normal text-[#151B73] underline transition-colors hover:text-[#5038F5]"
+                >
+                  Queue
+                </a>
+              </div>
+
+              <!-- SUBMISSION 1 -->
+              <div
+                class="mb-[20px] flex items-center justify-between border-b border-[#E5E7EB] pb-[14px]"
+              >
+                <div class="min-w-0">
+                  <h3
+                    class="font-['sans'] text-[20px] font-semibold text-[#0B0D2C]"
+                  >
+                    Rahul Sen
+                    <span
+                      class="mb-[4px] font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                    >
+                      • Batch A
+                    </span>
+                  </h3>
+
+                  <p
+                    class="font-['asans'] text-[20px] font-normal text-[#4B4B4B]"
+                  >
+                    Django REST API Authentication Lab
+                  </p>
+                </div>
+
+                <span
+                  class="ml-[8px] shrink-0 rounded-full bg-[#ECFCCB] px-[12px] py-[4px] font-['sans'] text-[12px] font-bold text-[#65A30D]"
+                >
+                  90 / 100
+                </span>
+              </div>
+
+              <!-- SUBMISSION 2 -->
+              <div
+                class="mb-[16px] flex items-center justify-between border-b border-[#E5E7EB] pb-[14px]"
+              >
+                <div class="min-w-0">
+                  <h3
+                    class="font-['sans'] text-[20px] font-semibold text-black"
+                  >
+                    Ananya Das
+                    <span
+                      class="mb-[4px] font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                    >
+                      • Batch A
+                    </span>
+                  </h3>
+
+                  <p class="font-['asans'] text-[20px] text-[#64748B]">
+                    Django REST API Authentication Lab
+                  </p>
+                </div>
+
+                <a
+                  href="#"
+                  class="grade-trigger ml-[8px] shrink-0 rounded-full bg-[#151B73] px-[12px] py-[4px] font-['asans'] text-[20px] font-normal text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md"
+                >
+                  Grade
+                </a>
+              </div>
+
+              <!-- submision 2 pop-up sms -->
+
+              <div
+                id="gradeModal"
+                class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/40 px-[16px] py-[20px]"
+              >
+                <!-- MODAL BOX -->
+                <div
+                  class="relative max-h-[90vh] w-full max-w-[435px] overflow-y-auto rounded-[14px] bg-white p-[20px] shadow-xl max-[480px]:p-[14px]"
+                >
+                  <!-- MODAL HEADING -->
+                  <div class="mb-[14px] flex items-center justify-between">
+                    <h2
+                      class="font-['sans'] text-[18px] font-bold text-[#0B0D2C]"
+                    >
+                      Grade Student Submission
+                    </h2>
+
+                    <!-- CLOSE BUTTON -->
+                    <button
+                      id="closeGradeModal"
+                      type="button"
+                      aria-label="Close modal"
+                      class="flex h-[24px] w-[24px] shrink-0 items-center justify-center rounded-full bg-[#F1F5F9] text-[18px] text-[#475569] transition-colors hover:bg-[#E2E8F0]"
+                    >
+                      &times;
+                    </button>
+                  </div>
+
+                  <!-- STUDENT INFORMATION -->
+                  <div
+                    class="mb-[12px] rounded-[10px] border border-[#E5E7EB] bg-[#F3F3FF] px-[16px] py-[16px]"
+                  >
+                    <h3
+                      class="font-['sans'] text-[13px] font-bold text-[#0B0D2C]"
+                    >
+                      <span id="gradeStudentName">Ananya Das</span>
+                      <span id="gradeStudentBatch">(Batch A)</span>
+                    </h3>
+
+                    <p
+                      class="mt-[2px] font-['sans'] text-[11px] font-bold text-[#151B73]"
+                    >
+                      Django REST API Authentication Lab
+                    </p>
+
+                    <a
+                      href="https://github.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mt-[4px] block break-all font-['asans'] text-[10px] text-[#4B4B4B] underline"
+                    >
+                      https://github.com/ananyadas-code/drf-jwt-service
+                    </a>
+                  </div>
+
+                  <!-- GRADE FORM -->
+                  <form id="gradeForm">
+                    <!-- MARKS -->
+                    <div class="mb-[12px]">
+                      <label
+                        for="marksAwarded"
+                        class="mb-[6px] block font-['asans'] text-[13px] font-normal text-[#0B0D2C]"
+                      >
+                        Marks Awarded (Out Of 100)
+                      </label>
+
+                      <input
+                        type="number"
+                        id="marksAwarded"
+                        name="marksAwarded"
+                        min="0"
+                        max="100"
+                        value="90"
+                        required
+                        class="h-[40px] w-full rounded-[9px] border border-[#E5E7EB] bg-[#F8FAFC] px-[12px] font-['asans'] text-[13px] text-[#0B0D2C] outline-none transition-all focus:border-[#151B73]"
+                      />
+                    </div>
+
+                    <!-- FACULTY FEEDBACK -->
+                    <div class="mb-[12px]">
+                      <label
+                        for="facultyFeedback"
+                        class="mb-[6px] block font-['asans'] text-[13px] font-normal text-[#0B0D2C]"
+                      >
+                        Faculty Feedback
+                      </label>
+
+                      <textarea
+                        id="facultyFeedback"
+                        name="facultyFeedback"
+                        rows="4"
+                        placeholder="Enter your feedback..."
+                        class="min-h-[87px] w-full resize-y rounded-[9px] border border-[#E5E7EB] bg-[#F8FAFC] px-[12px] py-[12px] font-['asans'] text-[12px] text-[#0B0D2C] outline-none transition-all placeholder:text-[#64748B] focus:border-[#151B73]"
+                      >
+Clean modular serializers and accurate JWT token permission handling.</textarea
+                      >
+                    </div>
+
+                    <!-- ACTION BUTTONS -->
+                    <div
+                      class="mt-[12px] flex flex-wrap items-center justify-end"
+                    >
+                      <!-- CANCEL -->
+                      <a
+                        href="#"
+                        id="cancelGrade"
+                        class="mr-[12px] inline-flex items-center justify-center rounded-full bg-[#F1F5F9] px-[14px] py-[8px] font-['asans'] text-[12px] font-medium text-[#475569] transition-colors hover:bg-[#E2E8F0]"
+                      >
+                        Cancel
+                      </a>
+
+                      <!-- SAVE GRADE -->
+                      <a
+                        href="#"
+                        id="saveGrade"
+                        class="inline-flex items-center justify-center rounded-full bg-[#151B73] px-[16px] py-[8px] font-['asans'] text-[12px] font-medium text-white transition-all duration-300 hover:bg-[#252D9A]"
+                      >
+                        Save Grade
+                      </a>
+                    </div>
+                  </form>
+                </div>
+              </div>
+
+              <!-- SUBMISSION 3 -->
+              <div
+                class="mb-[16px] flex items-center justify-between border-b border-[#E5E7EB] pb-[14px]"
+              >
+                <div class="min-w-0">
+                  <h3
+                    class="font-['sans'] text-[20px] font-semibold text-black"
+                  >
+                    Bikram Roy
+                    <span
+                      class="mb-[4px] font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                    >
+                      • Batch A
+                    </span>
+                  </h3>
+
+                  <p class="font-['asans'] text-[20px] text-[#64748B]">
+                    Django REST API Authentication Lab
+                  </p>
+                </div>
+
+                <a
+                  href="assessments-marks.html"
+                  class="ml-[8px] shrink-0 rounded-full bg-[#151B73] px-[12px] py-[4px] font-['asans'] text-[20px] text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md"
+                >
+                  Grade
+                </a>
+              </div>
+
+              <!-- SUBMISSION 4 -->
+              <div class="flex items-center justify-between">
+                <div class="min-w-0">
+                  <h3
+                    class="font-['sans'] text-[20px] font-semibold text-black"
+                  >
+                    Ria Paul Roy
+                    <span
+                      class="mb-[4px] font-['sans'] text-[16px] font-normal text-[#94A3B8]"
+                    >
+                      • Batch B
+                    </span>
+                  </h3>
+
+                  <p class="font-['asans'] text-[20px] text-[#64748B]">
+                    Python OOP Inventory &amp; Design Patterns
+                  </p>
+                </div>
+
+                <a
+                  href="assessments-marks.html"
+                  class="ml-[8px] shrink-0 rounded-full bg-[#151B73] px-[12px] py-[4px] font-['asans'] text-[20px] text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md"
+                >
+                  Grade
+                </a>
+              </div>
+            </div>
+
+            <!-- TODAY'S TEACHING SCHEDULE -->
+
+            <div
+              class="w-full rounded-[14px] border border-[#E5E7EB] bg-white p-[20px] max-[480px]:p-[14px]"
+            >
+              <!-- HEADING -->
+              <div
+                class="mb-[32px] flex flex-wrap items-center justify-between"
+              >
+                <h2
+                  class="font-['sans'] text-[26px] font-bold text-black max-[480px]:text-[18px]"
+                >
+                  Today's Teaching Schedule
+                </h2>
+
+                <span
+                  class="rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#131C7D]"
+                >
+                  2 Session
+                </span>
+              </div>
+
+              <!-- SESSION 1 -->
+              <div
+                class="mb-[20px] rounded-[12px] border border-[#E5E7EB] bg-[#F8FAFC] p-[32px] transition-all duration-300 hover:-translate-y-[2px] hover:shadow-md"
+              >
+                <div class="flex flex-wrap items-center justify-between">
+                  <div class="min-w-0">
+                    <p
+                      class="mb-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                    >
+                      10:30 AM - 12:00 PM • Lab Room 204
+                    </p>
+
+                    <h3
+                      class="mb-[4px] font-['sans'] text-[20px] font-bold text-black"
+                    >
+                      Python Programming (Batch A)
+                    </h3>
+
+                    <p
+                      class="font-['asans'] text-[20px] font-normal text-[#4B4B4B]"
+                    >
+                      REST API Auth &amp; Middleware Review
+                    </p>
+                  </div>
+
+                  <span
+                    class="shrink-0 rounded-full bg-[#ECFCCB] px-[12px] py-[4px] font-['asans'] text-[12px] font-bold text-[#65A30D]"
+                  >
+                    Completed
+                  </span>
+                </div>
+              </div>
+
+              <!-- SESSION 2 -->
+              <div
+                class="rounded-[12px] border border-[#E5E7EB] bg-[#F8FAFC] p-[32px] transition-all duration-300 hover:-translate-y-[2px] hover:shadow-md"
+              >
+                <div class="flex flex-wrap items-center justify-between">
+                  <div class="min-w-0">
+                    <p
+                      class="mb-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                    >
+                      10:30 AM - 12:00 PM • Lab Room 204
+                    </p>
+
+                    <h3
+                      class="mb-[4px] font-['sans'] text-[20px] font-bold text-black"
+                    >
+                      Python Programming (Batch A)
+                    </h3>
+
+                    <p class="font-['asans'] text-[20px] text-[#4B4B4B]">
+                      REST API Auth &amp; Middleware Review
+                    </p>
+                  </div>
+
+                  <span
+                    class="shrink-0 rounded-full bg-[#FEF3C7] px-[12px] py-[4px] font-['sans'] text-[12px] font-bold text-[#B45309]"
+                  >
+                    Upcoming
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/overview-dashboard-facqualty.js"></script>
+  </body>
+</html>

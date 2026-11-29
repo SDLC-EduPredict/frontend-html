@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My batches</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header
+      class="fixed left-0 top-0 z-[1000] flex min-h-[89px] w-full flex-nowrap items-center justify-between border-b border-[#E5E7EB] bg-white px-[28px] py-[20px] max-[1024px]:px-[14px] max-[767px]:min-h-[65px] max-[767px]:py-[10px] max-[480px]:px-[8px]"
+    >
+      <!-- LEFT SIDE -->
+      <div class="flex min-w-0 shrink items-center">
+        <!-- MOBILE MENU -->
+        <button
+          type="button"
+          id="menuBtn"
+          aria-label="Open sidebar"
+          class="mr-[12px] hidden shrink-0 text-[19px] text-[#151B73] max-[767px]:block"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- LOGO -->
+        <a
+          href="faculty-dashboard.html"
+          class="mr-[50px] block shrink-0 max-[1200px]:mr-[24px] max-[1024px]:mr-[12px] max-[767px]:hidden"
+        >
+          <img
+            src="./assets/overview-dash-std-img/logo.png"
+            alt="EDU-PREDICT"
+            class="block h-auto w-full max-w-[305px] max-[1200px]:max-w-[220px] max-[1024px]:max-w-[160px]"
+          />
+        </a>
+
+        <!-- PAGE TITLE -->
+        <h1
+          class="min-w-0 flex-1 overflow-hidden text-ellipsis whitespace-nowrap font-['sans'] text-[20px] font-bold text-black max-[1200px]:text-[18px] max-[1024px]:text-[15px] max-[767px]:text-[14px] max-[480px]:text-[12px]"
+        >
+          Assignments
+        </h1>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="flex shrink-0 items-center">
+        <!-- NOTIFICATION -->
+        <a
+          href="faculty-notifications.html"
+          aria-label="Notifications"
+          class="mr-[20px] inline-flex min-h-[48px] min-w-[48px] items-center justify-center rounded-[6px] bg-[#F3F0FF] p-[14px] text-[20px] text-black hover:bg-[#E8E3FF] max-[1024px]:mr-[10px] max-[1024px]:min-h-[40px] max-[1024px]:min-w-[40px] max-[1024px]:p-[10px] max-[480px]:mr-[6px] max-[480px]:min-h-[32px] max-[480px]:min-w-[32px] max-[480px]:p-[7px]"
+        >
+          <i class="fa-solid fa-bell"></i>
+        </a>
+
+        <!-- FACULTY PROFILE -->
+        <a
+          href="faculty-profile.html"
+          class="mr-[20px] flex shrink-0 items-center rounded-full bg-[#F3F0FF] px-[6px] py-[3px] max-[1024px]:mr-[10px] max-[480px]:mr-[6px]"
+        >
+          <span
+            class="mr-[10px] inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full bg-[#151B73] px-[10px] py-[10px] font-['sans'] text-[16px] font-bold text-white max-[1024px]:mr-[6px] max-[1024px]:min-h-[36px] max-[1024px]:min-w-[36px] max-[1024px]:text-[13px] max-[480px]:min-h-[28px] max-[480px]:min-w-[28px] max-[480px]:text-[10px]"
+          >
+            AC
+          </span>
+
+          <span class="flex flex-col whitespace-nowrap">
+            <span
+              class="font-['sans'] text-[16px] font-bold text-black max-[1024px]:text-[13px] max-[480px]:text-[10px]"
+            >
+              Arindam Chatterjee
+            </span>
+
+            <span
+              class="font-['asans'] text-[14px] text-[#4B4B4B] max-[1024px]:text-[11px] max-[480px]:text-[9px]"
+            >
+              Faculty Lead
+            </span>
+          </span>
+        </a>
+
+        <!-- LOGOUT -->
+        <a
+          href="login-Page.html"
+          class="inline-flex shrink-0 items-center rounded-full border border-[#FF8B8B] px-[16px] py-[10px] font-['asans'] text-[20px] text-[#EF4444] transition-colors hover:bg-[#FFF1F1] max-[1024px]:px-[10px] max-[1024px]:py-[7px] max-[1024px]:text-[14px] max-[480px]:px-[7px] max-[480px]:py-[6px] max-[480px]:text-[10px]"
+        >
+          <i
+            class="fa-solid fa-arrow-right-from-bracket mr-[12px] text-[24px] max-[1024px]:mr-[6px] max-[1024px]:text-[17px] max-[480px]:mr-[4px] max-[480px]:text-[12px]"
+          ></i>
+          Logout
+        </a>
+      </div>
+    </header>
+
+    <!-- FACULTY SIDEBAR -->
+
+    <aside
+      id="sidebar"
+      class="fixed left-0 top-[125px] bottom-0 z-[950] flex w-full max-w-[305px] -translate-x-full flex-col overflow-y-auto border-r border-[#E5E7EB] bg-white px-[14px] pt-[12px] pb-[20px] transition-transform duration-300 ease-in-out min-[768px]:translate-x-0"
+    >
+      <!-- MOBILE LOGO AND CLOSE BUTTON -->
+      <div
+        class="mb-[20px] flex items-center justify-between min-[768px]:hidden"
+      >
+        <a href="faculty-dashboard.html" class="block max-w-[180px]">
+          <img
+            src="./assets/overview-dash-std-img/logo.png"
+            alt="EDU-PREDICT"
+            class="block h-auto w-full"
+          />
+        </a>
+
+        <button
+          type="button"
+          id="closeSidebar"
+          aria-label="Close sidebar"
+          class="flex items-center justify-center rounded-full bg-[#F3F0FF] px-[10px] py-[8px] text-[20px] text-[#151B73]"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- FACULTY PROFILE -->
+      <div
+        class="mb-[20px] flex w-full shrink-0 items-center rounded-[12px] bg-[#F3F0FF] px-[10px] py-[10px]"
+      >
+        <span
+          class="mr-[12px] inline-flex shrink-0 items-center justify-center rounded-full bg-[#151B73] px-[12px] py-[11px] font-['sans'] text-[16px] font-bold text-white"
+        >
+          AC
+        </span>
+
+        <div class="min-w-0">
+          <p
+            class="font-['sans'] text-[16px] font-bold leading-tight text-[#1E293B]"
+          >
+            Arindam Chatterjee
+          </p>
+
+          <p class="whitespace-nowrap font-['asans'] text-[12px] text-black">
+            Python Programming Lead
+          </p>
+        </div>
+      </div>
+
+      <nav class="w-full">
+        <!-- FACULTY WORKSPACE -->
+        <p
+          class="mb-[20px] px-[8px] font-['sans'] text-[16px] font-bold uppercase text-[#64748B]"
+        >
+          Faculty Workspace
+        </p>
+
+        <ul class="flex flex-col">
+          <li class="mb-[12px]">
+            <a
+              href="overview-dashboard-facqualty.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i
+                class="fa-solid fa-table-cells-large mr-[14px] text-[24px]"
+              ></i>
+              <span class="whitespace-nowrap">Overview Dashboard</span>
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="my-batches-dash-faculty.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-book-open mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">My Batches</span>
+              <span class="ml-[12px] text-[14px]">2</span>
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="student-attend-dash-faculty.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-calendar-days mr-[14px] text-[24px]"></i>
+              <span>Student Attendance</span>
+              <span
+                class="ml-[12px] font-['sans'] text-[14px] font-semibold text-[#84CC16]"
+                >88%</span
+              >
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="assignment-dash-faculty.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-clipboard-list mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">Assignments</span>
+              <span
+                class="ml-[12px] rounded-full bg-[#FFF0D6] px-[10px] py-[4px] font-['asans'] text-[12px] text-[#D97706]"
+                >4</span
+              >
+            </a>
+          </li>
+
+          <li class="mb-[28px]">
+            <a
+              href="assessments-marks.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i
+                class="fa-solid fa-file-circle-check mr-[14px] text-[24px]"
+              ></i>
+              <span>Assessments &amp; Marks</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- INTELLIGENCE & ACCOUNT -->
+        <p
+          class="mb-[20px] px-[8px] font-['sans'] text-[16px] font-bold uppercase text-[#64748B]"
+        >
+          Intelligence &amp; Account
+        </p>
+
+        <ul class="flex flex-col">
+          <li class="mb-[12px]">
+            <a
+              href="predictor.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-chart-line mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">ML Score Predictor</span>
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="faculty-notifications.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-bell mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">Notifications</span>
+              <span
+                class="ml-[12px] rounded-full bg-[#EDE9FE] px-[10px] py-[4px] font-['asans'] text-[12px] text-[#6C63FF]"
+                >3</span
+              >
+            </a>
+          </li>
+
+          <li class="mb-[12px]">
+            <a
+              href="faculty-profile.html"
+              class="nav_link inline-flex w-fit max-w-full items-center rounded-[14px] px-[12px] py-[10px] font-['asans'] text-[20px] text-[#4B5563] transition-all duration-300 hover:bg-[#F3F0FF] hover:text-[#151B73]"
+            >
+              <i class="fa-solid fa-user-graduate mr-[14px] text-[24px]"></i>
+              <span class="whitespace-nowrap">Faculty Profile</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- MOBILE OVERLAY -->
+    <div
+      id="sidebarOverlay"
+      class="fixed inset-0 z-[900] hidden bg-black/40 min-[768px]:hidden"
+    ></div>
+
+    <main
+      class="ml-[305px] min-h-screen min-w-0 w-[calc(100%-305px)] pt-[89px] max-[767px]:ml-0 max-[767px]:w-full max-[767px]:pt-[65px]"
+    >
+      <section
+        class="mb-[48px] pt-[48px] w-full min-w-0 max-w-full overflow-x-clip"
+      >
+        <div class="row !mx-0 items-stretch">
+          <!-- PUBLISHED ASSIGNMENTS -->
+          <div
+            class="col col-100 !mb-[32px] !min-w-0 !px-[8px] w-full max-w-full basis-full"
+          >
+            <div
+              class="w-full min-w-0 rounded-[14px] border border-[#E5E7EB] bg-white p-[20px] max-[480px]:p-[14px]"
+            >
+              <!-- HEADING -->
+              <div
+                class="pt-[32px] pb-[24px] flex flex-wrap items-center justify-between border-b border-[#E5E7EB]"
+              >
+                <div>
+                  <h2
+                    class="font-['sans'] text-[26px] font-bold text-[#0B0D2C]"
+                  >
+                    Published Assignments
+                  </h2>
+
+                  <p class="pt-[4px] font-['asans'] text-[20px] text-[#4B4B4B]">
+                    Active labs and coding tasks across Batch A &amp; Batch B
+                  </p>
+                </div>
+
+                <a
+                  href="assignments.html"
+                  class="inline-flex items-center justify-center rounded-full bg-[#151B73] px-[16px] py-[10px] font-['asans'] text-[20px] text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md"
+                >
+                  <i class="fa-solid fa-plus mr-[8px]"></i>
+                  Create Assignment
+                </a>
+              </div>
+
+              <!-- ASSIGNMENT 1 -->
+              <div
+                class="mb-[32px] border-b border-[#E5E7EB] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div
+                  class="flex flex-wrap items-center justify-between pt-[32px] pb-[24px]"
+                >
+                  <div class="min-w-0">
+                    <div class="mb-[4px] flex flex-wrap items-center">
+                      <span
+                        class="font-['asans'] text-[20px] font-bold text-[#151B73]"
+                      >
+                        ADVANCED PYTHON &amp; OOP — BATCH A
+                      </span>
+
+                      <span class="mx-[10px] text-[#CBD5E1]">•</span>
+
+                      <span
+                        class="font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        Due Nov 28, 2026
+                      </span>
+                    </div>
+
+                    <h3 class="font-['sans'] text-[20px] font-bold text-black">
+                      Lab #05: Custom Python Decorators &amp; Context Managers
+                    </h3>
+                  </div>
+
+                  <span
+                    class="pt-[13.5px] shrink-0 rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                  >
+                    0 / 26 Submitted
+                  </span>
+                </div>
+              </div>
+
+              <!-- ASSIGNMENT 2 -->
+              <div
+                class="mb-[32px] border-b border-[#E5E7EB] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div
+                  class="flex flex-wrap items-center justify-between pt-[32px] pb-[24px]"
+                >
+                  <div class="min-w-0">
+                    <div class="mb-[4px] flex flex-wrap items-center">
+                      <span
+                        class="font-['asans'] text-[20px] font-bold text-[#151B73]"
+                      >
+                        ADVANCED PYTHON &amp; OOP — BATCH B
+                      </span>
+
+                      <span class="mx-[10px] text-[#CBD5E1]">•</span>
+
+                      <span
+                        class="font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        Due Nov 28, 2026
+                      </span>
+                    </div>
+
+                    <h3 class="font-['sans'] text-[20px] font-bold text-black">
+                      Lab #05: Custom Python Decorators &amp; Context Managers
+                    </h3>
+                  </div>
+
+                  <span
+                    class="pt-[13.5px] shrink-0 rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                  >
+                    0 / 26 Submitted
+                  </span>
+                </div>
+              </div>
+
+              <!-- ASSIGNMENT 3 -->
+              <div
+                class="mb-[32px] border-b border-[#E5E7EB] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div
+                  class="flex flex-wrap items-center justify-between pt-[32px] pb-[24px]"
+                >
+                  <div class="min-w-0">
+                    <div class="mb-[4px] flex flex-wrap items-center">
+                      <span
+                        class="font-['asans'] text-[20px] font-bold text-[#151B73]"
+                      >
+                        Python Programming — Batch A
+                      </span>
+
+                      <span class="mx-[10px] text-[#CBD5E1]">•</span>
+
+                      <span
+                        class="font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        Due Nov 22, 2026
+                      </span>
+                    </div>
+
+                    <h3 class="font-['sans'] text-[20px] font-bold text-black">
+                      Lab #05: Custom Python Decorators & Context Managers
+                    </h3>
+                  </div>
+
+                  <span
+                    class="pt-[13.5px] shrink-0 rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                  >
+                    34 / 38 Submitted
+                  </span>
+                </div>
+              </div>
+
+              <!-- ASSIGNMENT 4 -->
+              <div
+                class="mb-[32px] border-b border-[#E5E7EB] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div
+                  class="flex flex-wrap items-center justify-between pt-[32px] pb-[24px]"
+                >
+                  <div class="min-w-0">
+                    <div class="mb-[4px] flex flex-wrap items-center">
+                      <span
+                        class="font-['asans'] text-[20px] font-bold text-[#151B73]"
+                      >
+                        Python Programming — Batch A
+                      </span>
+
+                      <span class="mx-[10px] text-[#CBD5E1]">•</span>
+
+                      <span
+                        class="font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        Due Nov 24, 2026
+                      </span>
+                    </div>
+
+                    <h3 class="font-['sans'] text-[20px] font-bold text-black">
+                      Lab #03: Python OOP Inventory & Design Patterns
+                    </h3>
+                  </div>
+
+                  <span
+                    class="pt-[13.5px] shrink-0 rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                  >
+                    34 / 38 Submitted
+                  </span>
+                </div>
+              </div>
+
+              <!-- ASSIGNMENT 5 -->
+              <div
+                class="mb-[32px] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div
+                  class="flex flex-wrap items-center justify-between pt-[32px] pb-[24px]"
+                >
+                  <div class="min-w-0">
+                    <div class="mb-[4px] flex flex-wrap items-center">
+                      <span
+                        class="font-['asans'] text-[20px] font-bold text-[#151B73]"
+                      >
+                        Python Programming — Batch A
+                      </span>
+
+                      <span class="mx-[10px] text-[#CBD5E1]">•</span>
+
+                      <span
+                        class="font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        Due Nov 10, 2026
+                      </span>
+                    </div>
+
+                    <h3 class="font-['sans'] text-[20px] font-bold text-black">
+                      Lab #02: File Parsing & CLI Analytics Tool
+                    </h3>
+                  </div>
+
+                  <span
+                    class="pt-[13.5px] shrink-0 rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                  >
+                    38 / 38 Submitted
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- STUDENT SUBMISSIONS QUEUE -->
+
+          <div
+            class="col col-100 !mb-[48px] !min-w-0 !px-[8px] w-full max-w-full basis-full"
+          >
+            <div
+              class="w-full min-w-0 rounded-[14px] border border-[#E5E7EB] bg-white p-[20px] max-[480px]:p-[14px]"
+            >
+              <!-- HEADING -->
+              <div
+                class="pt-[32px] pb-[24px] flex flex-wrap items-center justify-between border-b border-[#E5E7EB]"
+              >
+                <div>
+                  <h2
+                    class="font-['sans'] text-[26px] font-bold text-[#0B0D2C]"
+                  >
+                    Student Submissions Queue
+                  </h2>
+
+                  <p class="pt-[4px] font-['asans'] text-[20px] text-[#64748B]">
+                    Review code repositories and assign marks out of 100
+                  </p>
+                </div>
+
+                <span
+                  class="rounded-full bg-[#FEF3C7] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#B45309]"
+                >
+                  3 Pending Review
+                </span>
+              </div>
+
+              <!-- STUDENT 1 -->
+              <div
+                class="mb-[32px] border-b border-[#E5E7EB] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div class="flex flex-wrap items-center justify-between">
+                  <div class="min-w-0">
+                    <div class="mb-[8px] flex flex-wrap items-center">
+                      <h3
+                        class="mr-[12px] font-['sans'] text-[20px] font-semibold text-black"
+                      >
+                        Rahul Sen
+                      </h3>
+
+                      <span
+                        class="rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                      >
+                        Batch A
+                      </span>
+
+                      <span
+                        class="ml-[20px] font-['asans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        • 18 Mins Ago
+                      </span>
+                    </div>
+
+                    <p
+                      class="mb-[8px] font-['asans'] text-[20px] text-[#4B4B4B]"
+                    >
+                      Django REST API Authentication Lab
+                    </p>
+
+                    <a
+                      href="https://github.com/"
+                      target="_blank"
+                      class="break-all font-['asans'] text-[16px] font-normal text-[#64748B] underline"
+                    >
+                      https://github.com/rahul-sen/django-rest-auth-lab
+                    </a>
+                  </div>
+
+                  <span
+                    class="shrink-0 rounded-full bg-[#ECFCCB] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#65A30D]"
+                  >
+                    Graded 90 / 100
+                  </span>
+                </div>
+              </div>
+
+              <!-- STUDENT 2 -->
+              <div
+                class="mb-[32px] border-b border-[#E5E7EB] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div class="flex flex-wrap items-center justify-between">
+                  <div class="min-w-0">
+                    <div class="mb-[8px] flex flex-wrap items-center">
+                      <h3
+                        class="mr-[12px] font-['sans'] text-[20px] font-semibold text-black"
+                      >
+                        Ananya Das
+                      </h3>
+
+                      <span
+                        class="rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                      >
+                        Batch A
+                      </span>
+
+                      <span
+                        class="ml-[12px] font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        • 1 Hour Ago
+                      </span>
+                    </div>
+
+                    <p
+                      class="mb-[8px] font-['asans'] text-[20px] font-normal text-[#64748B]"
+                    >
+                      Django REST API Authentication Lab
+                    </p>
+
+                    <a
+                      href="https://github.com/"
+                      target="_blank"
+                      class="break-all font-['asans'] text-[16px] text-[#64748B] underline"
+                    >
+                      https://github.com/ananyadas-code/drf-jwt-service
+                    </a>
+                  </div>
+
+                  <div class="flex shrink-0 flex-wrap items-center">
+                    <span
+                      class="mr-[8px] rounded-full bg-[#FEF3C7] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#B45309]"
+                    >
+                      Pending
+                    </span>
+
+                    <a
+                      href="assessments-marks.html"
+                      class="rounded-full bg-[#151B73] px-[16px] py-[10px] font-['asans'] text-[20px] text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md"
+                    >
+                      Grade Submission
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STUDENT 3 -->
+              <div
+                class="mb-[32px] border-b border-[#E5E7EB] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div class="flex flex-wrap items-center justify-between">
+                  <div class="min-w-0">
+                    <div class="mb-[8px] flex flex-wrap items-center">
+                      <h3
+                        class="mr-[12px] font-['sans'] text-[20px] font-semibold text-black"
+                      >
+                        Bikram Roy
+                      </h3>
+
+                      <span
+                        class="rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                      >
+                        Batch A
+                      </span>
+
+                      <span
+                        class="ml-[12px] font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        • 3 Hour Ago
+                      </span>
+                    </div>
+
+                    <p
+                      class="mb-[8px] font-['asans'] text-[20px] font-normal text-[#64748B]"
+                    >
+                      Django REST API Authentication Lab
+                    </p>
+
+                    <a
+                      href="https://github.com/"
+                      target="_blank"
+                      class="break-all font-['asans'] text-[16px] text-[#64748B] underline"
+                    >
+                      https://github.com/bikramroy99/edu-api-auth
+                    </a>
+                  </div>
+
+                  <div class="flex shrink-0 flex-wrap items-center">
+                    <span
+                      class="mr-[8px] rounded-full bg-[#FEF3C7] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#B45309]"
+                    >
+                      Pending
+                    </span>
+
+                    <a
+                      href="assessments-marks.html"
+                      class="rounded-full bg-[#151B73] px-[16px] py-[10px] font-['asans'] text-[20px] text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md"
+                    >
+                      Grade Submission
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STUDENT 4 -->
+              <div
+                class="mb-[32px] border-b border-[#E5E7EB] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div class="flex flex-wrap items-center justify-between">
+                  <div class="min-w-0">
+                    <div class="mb-[8px] flex flex-wrap items-center">
+                      <h3
+                        class="mr-[12px] font-['sans'] text-[20px] font-semibold text-black"
+                      >
+                        Sneha Paul
+                      </h3>
+
+                      <span
+                        class="rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                      >
+                        Batch B
+                      </span>
+
+                      <span
+                        class="ml-[12px] font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        • Yesterday
+                      </span>
+                    </div>
+
+                    <p
+                      class="mb-[8px] font-['asans'] text-[20px] font-normal text-[#64748B]"
+                    >
+                      Python OOP Inventory & Design Patterns
+                    </p>
+
+                    <a
+                      href="https://github.com/"
+                      target="_blank"
+                      class="break-all font-['asans'] text-[16px] text-[#64748B] underline"
+                    >
+                      https://github.com/snehapaul/oop-factory-inventory
+                    </a>
+                  </div>
+
+                  <div class="flex shrink-0 flex-wrap items-center">
+                    <span
+                      class="mr-[8px] rounded-full bg-[#FEF3C7] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#B45309]"
+                    >
+                      Pending
+                    </span>
+
+                    <a
+                      href="assessments-marks.html"
+                      class="rounded-full bg-[#151B73] px-[16px] py-[10px] font-['asans'] text-[20px] text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md"
+                    >
+                      Grade Submission
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STUDENT 5 -->
+              <div
+                class="mb-[32px] border-b border-[#E5E7EB] py-[14px] transition-all duration-300 hover:bg-[#F8FAFC] max-[480px]:py-[12px]"
+              >
+                <div class="flex flex-wrap items-center justify-between">
+                  <div class="min-w-0">
+                    <div class="mb-[8px] flex flex-wrap items-center">
+                      <h3
+                        class="mr-[12px] font-['sans'] text-[20px] font-semibold text-black"
+                      >
+                        Priya Nair
+                      </h3>
+
+                      <span
+                        class="rounded-full bg-[#F3F0FF] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#151B73]"
+                      >
+                        Batch A
+                      </span>
+
+                      <span
+                        class="ml-[12px] font-['sans'] text-[16px] font-bold text-[#94A3B8]"
+                      >
+                        • Yesterday
+                      </span>
+                    </div>
+
+                    <p
+                      class="mb-[8px] font-['asans'] text-[20px] font-normal text-[#64748B]"
+                    >
+                      Django REST API Authentication Lab
+                    </p>
+
+                    <a
+                      href="https://github.com/"
+                      target="_blank"
+                      class="break-all font-['asans'] text-[16px] text-[#64748B] underline"
+                    >
+                      https://github.com/priyanair-dev/rest-auth-api
+                    </a>
+                  </div>
+
+                  <div class="flex shrink-0 flex-wrap items-center">
+                    <span
+                      class="mr-[8px] rounded-full bg-[#FEF3C7] px-[12px] py-[4px] font-['sans'] text-[16px] font-bold text-[#B45309]"
+                    >
+                      Pending
+                    </span>
+
+                    <a
+                      href="assessments-marks.html"
+                      class="rounded-full bg-[#151B73] px-[16px] py-[10px] font-['asans'] text-[20px] text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[#252D9A] hover:shadow-md"
+                    >
+                      Grade Submission
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/overview-dashboard-facqualty.js"></script>
+  </body>
+</html>
