@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header
+      class="absolute inset-x-0 top-0 z-[999] block w-full min-w-0 bg-[#F4F4F4]"
+    >
+      <!-- NAVBAR CONTAINER -->
+      <div
+        class="mx-auto w-full max-w-[1760px] px-[40px] max-[767px]:px-[16px] max-[380px]:px-[12px]"
+      >
+        <nav
+          class="relative flex min-h-[90px] w-full items-center justify-between py-[12px] max-[767px]:min-h-[70px] max-[380px]:min-h-[64px]"
+        >
+          <!-- LOGO -->
+          <div class="shrink-0">
+            <a href="index.html" class="inline-block">
+              <img
+                src="./assets/logo.png"
+                alt="EDU-PREDICT"
+                class="block h-auto w-full max-w-[325px] max-[1100px]:max-w-[240px] max-[767px]:max-w-[190px] max-[480px]:max-w-[145px] max-[380px]:max-w-[120px]"
+              />
+            </a>
+          </div>
+
+          <!-- DESKTOP NAVIGATION -->
+          <div
+            id="desktopNav"
+            class="absolute left-1/2 hidden -translate-x-1/2 min-[1100px]:block"
+          >
+            <ul class="flex items-center whitespace-nowrap">
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="index.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Home
+                </a>
+              </li>
+
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="about.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  About
+                </a>
+              </li>
+
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="courses.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Courses
+                </a>
+              </li>
+
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="categories.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Categories
+                </a>
+              </li>
+
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="faculty.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Faculty
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="contact.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- RIGHT SIDE BUTTONS -->
+          <div class="ml-auto flex shrink-0 items-center">
+            <!-- LOGIN -->
+            <a
+              href="login.html"
+              class="mr-[24px] whitespace-nowrap font-['asans'] text-[18px] text-black transition-colors duration-300 hover:text-[#131C7D] xl:text-[20px] max-[767px]:mr-[12px] max-[480px]:hidden"
+            >
+              Log In
+            </a>
+
+            <!-- REGISTER BUTTON -->
+            <a
+              href="register.html"
+              class="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-[50px] bg-[#131C7D] px-[24px] py-[14px] font-['asans'] text-[18px] text-white shadow-[0_4px_12px_rgba(19,28,125,0.15)] transition-all duration-300 hover:-translate-y-[3px] hover:bg-[#2535B5] hover:shadow-[0_8px_18px_rgba(19,28,125,0.25)] active:translate-y-0 xl:text-[20px] max-[767px]:px-[15px] max-[767px]:py-[11px] max-[767px]:text-[15px] max-[380px]:px-[11px] max-[380px]:py-[9px] max-[380px]:text-[13px]"
+            >
+              Register Now
+            </a>
+          </div>
+
+          <!-- HAMBURGER BUTTON -->
+          <button
+            type="button"
+            id="menuBtn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+            class="ml-[18px] hidden h-[40px] w-[40px] shrink-0 cursor-pointer items-center justify-center rounded-[6px] text-[24px] text-[#131C7D] transition-colors duration-300 hover:bg-[#E7E8F5] max-[1099px]:flex max-[380px]:ml-[10px]"
+          >
+            <i id="menuIcon" class="fa-solid fa-bars"></i>
+          </button>
+
+          <!-- MOBILE NAVIGATION DROPDOWN -->
+          <div
+            id="mobileNav"
+            class="absolute left-0 right-0 top-full z-[1000] hidden w-full rounded-b-[10px] border-t border-[#E5E5E5] bg-[#F4F4F4] px-[20px] py-[20px] shadow-[0_8px_25px_rgba(0,0,0,0.12)] max-[380px]:px-[16px]"
+          >
+            <ul class="flex w-full flex-col items-start">
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="index.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Home
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="about.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  About Institute
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="courses.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Courses
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="categories.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Categories
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="faculty.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Faculty
+                </a>
+              </li>
+
+              <li class="w-full py-[13px]">
+                <a
+                  href="contact.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- banner_section -->
+
+    <main>
+      <!-- GET IN TOUCH SECTION -->
+      <section
+        class="w-full bg-gradient-to-b from-[#FCFAFF] to-[#F5F0FF] pt-[80px] mb-[32px] max-[767px]:pt-[28px] max-[767px]:pb-[24px] max-[480px]:pt-[24px] max-[480px]:pb-[20px]"
+      >
+        <div class="container">
+          <div class="mx-auto w-full max-w-[1280px] text-center">
+            <!-- GET IN TOUCH BADGE -->
+            <div class="pb-[18px] max-[767px]:pb-[14px] pt-[80px] mb-[32px]">
+              <div
+                class="inline-flex items-center rounded-full bg-[#F4EFFE] px-[12px] py-[6px] max-[480px]:px-[9px] max-[480px]:py-[4px]"
+              >
+                <i
+                  class="fa-solid fa-graduation-cap text-[12px] text-[#131C7D] max-[480px]:text-[10px]"
+                ></i>
+
+                <span
+                  class="pl-[8px] font-['asans'] text-[11px] font-normal text-[#131C7D] max-[480px]:pl-[6px] max-[480px]:text-[9px]"
+                >
+                  Get In Touch
+                </span>
+              </div>
+            </div>
+
+            <!-- HEADING -->
+            <h1
+              class="font-['slab'] text-[84px] font-medium mb-[32px] text-black max-[1100px]:text-[42px] max-[767px]:text-[32px] max-[640px]:text-[30px] max-[480px]:text-[25px] max-[360px]:text-[22px]"
+            >
+              Plan Your Future In
+              <span class="education-highlight">Education</span>
+
+              <br class="max-[480px]:hidden" />
+
+              <span class="max-[480px]:block">
+                With
+                <span class="text-[#131C7D]">Edu-predict</span>
+              </span>
+            </h1>
+
+            <!-- DESCRIPTION -->
+            <p
+              class="mx-auto max-w-[1280px] pb-[80px] font-['asans'] text-[20px] font-normal leading-[18px] text-[#7A7A7A] max-[767px]:max-w-[580px] max-[767px]:text-[11px] max-[767px]:leading-[16px] max-[480px]:max-w-[340px] max-[480px]:pt-[12px] max-[480px]:text-[9px] max-[480px]:leading-[14px]"
+            >
+              Have questions, need course guidance, or want a customized career
+              roadmap? Reach out to our academic team to learn more about our
+              predictive AI programs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- card-section -->
+
+      <section
+        class="w-full bg-white pt-[24px] pb-[34px] max-[767px]:pt-[20px] max-[767px]:pb-[25px]"
+      >
+        <div class="container">
+          <!-- SECTION HEADING -->
+          <h2
+            class="text-center font-['slab'] text-[25px] font-bold text-[#0B0D2C] max-[480px]:text-[21px]"
+          >
+            Get in Touch
+            <span class="text-[#131C7D]">With Us</span>
+          </h2>
+
+          <!-- CONTACT CARDS -->
+          <div
+            class="row mx-auto w-full max-w-[1620px] items-stretch justify-center pt-[24px] max-[767px]:pt-[18px]"
+          >
+            <!-- CARD 1: ADMISSIONS -->
+            <div
+              class="col col-33 !w-1/3 !max-w-1/3 !flex-[0_0_33.333333%] !px-[10px] flex max-[1100px]:!w-1/2 max-[1100px]:!max-w-1/2 max-[1100px]:!flex-[0_0_50%] max-[560px]:!w-full max-[560px]:!max-w-full max-[560px]:!flex-[0_0_100%] max-[560px]:!px-[5px] max-[560px]:pb-[16px]"
+            >
+              <div
+                class="flex w-full max-w-[519px] min-h-[371px] flex-col rounded-[12px] bg-[#F4EFFE] px-[20px] pt-[24px] pb-[20px] shadow-[0_2px_4px_rgba(0,0,0,0.20)] transition-all duration-300 ease-in-out hover:-translate-y-[8px] hover:shadow-[0_12px_28px_rgba(19,28,125,0.16)] max-[767px]:min-h-[340px] max-[560px]:min-h-0 max-[560px]:px-[16px] max-[560px]:pt-[18px]"
+              >
+                <!-- ICON AND IMAGE -->
+                <div class="flex items-center justify-between">
+                  <div
+                    class="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full border border-[#C7C5FF] bg-[#F8F6FF] text-[#131C7D] max-[560px]:h-[46px] max-[560px]:w-[46px]"
+                  >
+                    <i
+                      class="fa-regular fa-envelope text-[25px] max-[560px]:text-[21px]"
+                    ></i>
+                  </div>
+
+                  <img
+                    src="assets/contact_img/card_1.png"
+                    alt="Admissions and counselling"
+                    class="h-[110px] w-[110px] rounded-[8px] object-cover transition-transform duration-300 hover:scale-105 max-[767px]:h-[90px] max-[767px]:w-[90px] max-[560px]:h-[82px] max-[560px]:w-[82px]"
+                  />
+                </div>
+
+                <!-- CONTENT -->
+                <h3
+                  class="pt-[16px] pb-[10px] font-['plus'] text-[25px] font-bold text-[#131C7D] max-[1100px]:text-[21px] max-[767px]:text-[19px] max-[560px]:pt-[14px] max-[560px]:text-[20px] max-[380px]:text-[18px]"
+                >
+                  Admissions &amp; Counseling
+                </h3>
+
+                <p
+                  class="whitespace-nowrap pb-[10px] font-['slab'] text-[20px] font-normal text-[#0B0D2C] max-[1100px]:text-[17px] max-[767px]:text-[15px] max-[560px]:text-[16px] max-[380px]:text-[13px]"
+                >
+                  admissions@edupredict.in
+                </p>
+
+                <p
+                  class="whitespace-nowrap font-['asans'] text-[15px] font-normal text-[#334155] max-[1100px]:text-[13px] max-[767px]:text-[12px] max-[560px]:text-[13px] max-[380px]:text-[11px]"
+                >
+                  <span
+                    class="mr-[5px] inline-block h-[7px] w-[7px] rounded-full bg-[#16A34A]"
+                  ></span>
+                  Response within 2 business hours
+                </p>
+
+                <!-- BUTTON -->
+                <div class="mt-auto pt-[13px]">
+                  <a
+                    href="mailto:admissions@edupredict.in"
+                    class="mx-auto flex h-[48px] w-full max-w-[451px] items-center justify-center rounded-full bg-[#171B82] font-['asans'] text-[20px] font-normal text-white transition-all duration-300 ease-in-out hover:scale-[1.02] hover:bg-[#292FA5] hover:shadow-[0_6px_16px_rgba(23,27,130,0.25)] active:scale-[0.98] max-[767px]:h-[44px] max-[767px]:text-[17px] max-[560px]:h-[46px]"
+                  >
+                    Send Email
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- CARD 2: ACADEMIC DESK -->
+            <div
+              class="col col-33 !w-1/3 !max-w-1/3 !flex-[0_0_33.333333%] !px-[10px] flex max-[1100px]:!w-1/2 max-[1100px]:!max-w-1/2 max-[1100px]:!flex-[0_0_50%] max-[560px]:!w-full max-[560px]:!max-w-full max-[560px]:!flex-[0_0_100%] max-[560px]:!px-[5px] max-[560px]:pb-[16px]"
+            >
+              <div
+                class="flex w-full max-w-[519px] min-h-[371px] flex-col rounded-[12px] bg-[#F4EFFE] px-[20px] pt-[24px] pb-[20px] shadow-[0_2px_4px_rgba(0,0,0,0.20)] transition-all duration-300 ease-in-out hover:-translate-y-[8px] hover:shadow-[0_12px_28px_rgba(19,28,125,0.16)] max-[767px]:min-h-[340px] max-[560px]:min-h-0 max-[560px]:px-[16px] max-[560px]:pt-[18px]"
+              >
+                <!-- ICON AND IMAGE -->
+                <div class="flex items-center justify-between">
+                  <div
+                    class="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full border border-[#C7C5FF] bg-[#F8F6FF] text-[#131C7D] max-[560px]:h-[46px] max-[560px]:w-[46px]"
+                  >
+                    <i
+                      class="fa-solid fa-phone text-[25px] max-[560px]:text-[21px]"
+                    ></i>
+                  </div>
+
+                  <img
+                    src="assets/contact_img/card_2.png"
+                    alt="Academic support team"
+                    class="h-[110px] w-[110px] rounded-[8px] object-cover transition-transform duration-300 hover:scale-105 max-[767px]:h-[90px] max-[767px]:w-[90px] max-[560px]:h-[82px] max-[560px]:w-[82px]"
+                  />
+                </div>
+
+                <!-- CONTENT -->
+                <h3
+                  class="pt-[16px] pb-[10px] font-['plus'] text-[25px] font-bold text-[#131C7D] max-[1100px]:text-[21px] max-[767px]:text-[19px] max-[560px]:pt-[14px] max-[560px]:text-[20px] max-[380px]:text-[18px]"
+                >
+                  Call Our Academic Desk
+                </h3>
+
+                <p
+                  class="whitespace-nowrap pb-[10px] font-['slab'] text-[20px] font-normal text-[#0B0D2C] max-[1100px]:text-[17px] max-[767px]:text-[15px] max-[560px]:text-[16px] max-[380px]:text-[14px]"
+                >
+                  +91 33 4000 1234
+                </p>
+
+                <p
+                  class="whitespace-nowrap font-['asans'] text-[15px] font-normal text-[#334155] max-[1100px]:text-[12px] max-[767px]:text-[11px] max-[560px]:text-[13px] max-[380px]:text-[11px]"
+                >
+                  <span
+                    class="mr-[5px] inline-block h-[7px] w-[7px] rounded-full bg-[#16A34A]"
+                  ></span>
+                  Mon – Sat, 9:30 AM – 7:00 PM IST
+                </p>
+
+                <!-- BUTTON -->
+                <div class="mt-auto pt-[13px]">
+                  <a
+                    href="tel:+913340001234"
+                    class="mx-auto flex h-[48px] w-full max-w-[451px] items-center justify-center rounded-full bg-[#171B82] font-['asans'] text-[20px] font-normal text-white transition-all duration-300 ease-in-out hover:scale-[1.02] hover:bg-[#292FA5] hover:shadow-[0_6px_16px_rgba(23,27,130,0.25)] active:scale-[0.98] max-[767px]:h-[44px] max-[767px]:text-[17px] max-[560px]:h-[46px]"
+                  >
+                    Call Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- CARD 3: CAMPUS VISIT -->
+            <div
+              class="col col-33 !w-1/3 !max-w-1/3 !flex-[0_0_33.333333%] !px-[10px] flex max-[1100px]:!w-1/2 max-[1100px]:!max-w-1/2 max-[1100px]:!flex-[0_0_50%] max-[560px]:!w-full max-[560px]:!max-w-full max-[560px]:!flex-[0_0_100%] max-[560px]:!px-[5px]"
+            >
+              <div
+                class="flex w-full max-w-[519px] min-h-[371px] flex-col rounded-[12px] bg-[#F4EFFE] px-[20px] pt-[24px] pb-[20px] shadow-[0_2px_4px_rgba(0,0,0,0.20)] transition-all duration-300 ease-in-out hover:-translate-y-[8px] hover:shadow-[0_12px_28px_rgba(19,28,125,0.16)] max-[767px]:min-h-[340px] max-[560px]:min-h-0 max-[560px]:px-[16px] max-[560px]:pt-[18px]"
+              >
+                <!-- ICON AND IMAGE -->
+                <div class="flex items-center justify-between">
+                  <div
+                    class="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full border border-[#C7C5FF] bg-[#F8F6FF] text-[#131C7D] max-[560px]:h-[46px] max-[560px]:w-[46px]"
+                  >
+                    <i
+                      class="fa-regular fa-user text-[25px] max-[560px]:text-[21px]"
+                    ></i>
+                  </div>
+
+                  <img
+                    src="assets/contact_img/card_3.png"
+                    alt="Campus visit"
+                    class="h-[110px] w-[110px] rounded-[8px] object-cover transition-transform duration-300 hover:scale-105 max-[767px]:h-[90px] max-[767px]:w-[90px] max-[560px]:h-[82px] max-[560px]:w-[82px]"
+                  />
+                </div>
+
+                <!-- CONTENT -->
+                <h3
+                  class="pt-[16px] pb-[10px] font-['plus'] text-[25px] font-bold text-[#131C7D] max-[1100px]:text-[21px] max-[767px]:text-[19px] max-[560px]:pt-[14px] max-[560px]:text-[20px] max-[380px]:text-[18px]"
+                >
+                  Visit Our Campus
+                </h3>
+
+                <p
+                  class="whitespace-nowrap pb-[10px] font-['slab'] text-[20px] font-normal text-[#0B0D2C] max-[1100px]:text-[17px] max-[767px]:text-[15px] max-[560px]:text-[16px] max-[380px]:text-[14px]"
+                >
+                  Sector V, Salt Lake, Kolkata
+                </p>
+
+                <p
+                  class="whitespace-nowrap font-['asans'] text-[15px] font-normal text-[#334155] max-[1100px]:text-[12px] max-[767px]:text-[11px] max-[560px]:text-[13px] max-[380px]:text-[11px]"
+                >
+                  <span
+                    class="mr-[5px] inline-block h-[7px] w-[7px] rounded-full bg-[#16A34A]"
+                  ></span>
+                  Book an in-person demo session
+                </p>
+
+                <!-- BUTTON -->
+                <div class="mt-auto pt-[13px]">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Sector+V+Salt+Lake+Kolkata"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mx-auto flex h-[48px] w-full max-w-[451px] items-center justify-center rounded-full bg-[#171B82] font-['asans'] text-[20px] font-normal text-white transition-all duration-300 ease-in-out hover:scale-[1.02] hover:bg-[#292FA5] hover:shadow-[0_6px_16px_rgba(23,27,130,0.25)] active:scale-[0.98] max-[767px]:h-[44px] max-[767px]:text-[17px] max-[560px]:h-[46px]"
+                  >
+                    Plan a Visit
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- contact section -->
+
+      <section class="w-full bg-[#FFD45C] py-[40px] max-[767px]:py-[25px]">
+        <div class="container">
+          <div class="mx-auto w-full max-w-[1760px]">
+            <div class="row mx-0 items-stretch">
+              <!-- LEFT: CONTACT FORM -->
+
+              <div
+                class="col col-50 !w-1/2 !max-w-[867px] !flex-[0_0_50%] !px-[6px] max-[1100px]:!w-full max-[1100px]:!max-w-full max-[1100px]:!flex-[0_0_100%]"
+              >
+                <div
+                  class="w-full rounded-[12px] bg-white px-[25px] pt-[24px] pb-[25px] max-[480px]:px-[16px]"
+                >
+                  <h2
+                    class="font-['slab'] text-[32px] max-[767px]:text-[24px] font-normal text-[#131C7D]"
+                  >
+                    Send Us a Message
+                  </h2>
+
+                  <form
+                    id="contactForm"
+                    action="#"
+                    method="post"
+                    class="pt-[24px]"
+                  >
+                    <!-- FULL NAME -->
+                    <div>
+                      <label
+                        for="fullName"
+                        class="block font-['robo'] text-[14px] text-[#0F1B61]"
+                      >
+                        Full Name
+                      </label>
+
+                      <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        required
+                        class="block w-full rounded-[7px] border border-[#B8BCE0] px-[16px] py-[14.5px] font-['robo'] text-[15px] outline-none placeholder:text-[#94A3B8] focus:border-[#131C7D]"
+                      />
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="pt-[24px]">
+                      <label
+                        for="emailAddress"
+                        class="block font-['robo'] text-[14px] text-[#0F1B61]"
+                      >
+                        Email Address
+                      </label>
+
+                      <input
+                        type="email"
+                        id="emailAddress"
+                        name="email"
+                        placeholder="name@example.com"
+                        required
+                        class="block w-full rounded-[7px] border border-[#B8BCE0] px-[16px] py-[14.5px] font-['robo'] text-[15px] outline-none placeholder:text-[#94A3B8] focus:border-[#131C7D]"
+                      />
+
+                      <p
+                        id="emailError"
+                        class="hidden pt-[5px] font-['robo'] text-[12px] text-red-600"
+                      >
+                        Please enter a valid email address.
+                      </p>
+                    </div>
+
+                    <!-- PHONE NUMBER -->
+                    <div class="pt-[24px]">
+                      <label
+                        for="phoneNumber"
+                        class="block font-['robo'] text-[14px] text-[#0F1B61]"
+                      >
+                        Phone Number
+                      </label>
+
+                      <input
+                        type="tel"
+                        id="phoneNumber"
+                        name="phone"
+                        placeholder="+91 9876 54321"
+                        maxlength="10"
+                        required
+                        class="block w-full rounded-[7px] border border-[#B8BCE0] px-[16px] py-[14.5px] font-['robo'] text-[15px] outline-none placeholder:text-[#94A3B8] focus:border-[#131C7D]"
+                      />
+                    </div>
+
+                    <!-- INTERESTED TRACK -->
+                    <div class="pt-[24px]">
+                      <label
+                        for="interestedTrack"
+                        class="block font-['robo'] text-[14px] text-[#0F1B61]"
+                      >
+                        Interested Track
+                      </label>
+
+                      <select
+                        id="interestedTrack"
+                        name="track"
+                        required
+                        class="block w-full rounded-[7px] border border-[#B8BCE0] bg-white px-[16px] py-[14.5px] font-['robo'] text-[15px] outline-none focus:border-[#131C7D]"
+                      >
+                        <option value="" selected disabled>
+                          Select Interested Track
+                        </option>
+                        <option value="Python + Django">Python + Django</option>
+                        <option value="Full Stack">Full Stack</option>
+                        <option value="Data Science">Data Science</option>
+                        <option value="ML & AI">ML & AI</option>
+                        <option value="Career Counselling">
+                          Career Counselling
+                        </option>
+                      </select>
+                    </div>
+
+                    <!-- SUBMIT BUTTON -->
+                    <div class="pt-[24px] mb-[44px]">
+                      <a
+                        href="#"
+                        id="sendMessageBtn"
+                        class="flex w-full items-center justify-center rounded-full bg-[#171B82] py-[15px] font-['inter'] text-[20px] font-bold text-white transition-all duration-300 hover:bg-[#292FA5]"
+                      >
+                        Send Message
+                      </a>
+                    </div>
+                  </form>
+                </div>
+              </div>
+
+              <!-- RIGHT: COUNSELING + MAP -->
+
+              <div
+                class="col col-50 !w-1/2 !max-w-[869px] !flex-[0_0_50%] !px-[6px] max-[1100px]:!w-full max-[1100px]:!max-w-full max-[1100px]:!flex-[0_0_100%] max-[1100px]:pt-[20px]"
+              >
+                <!-- COUNSELING CARD -->
+                <div
+                  class="w-full min-w-0 rounded-[12px] bg-white px-[24px] pt-[45px] pb-[44px] max-[767px]:px-[16px] max-[767px]:pt-[24px] max-[767px]:pb-[24px] max-[389px]:px-[12px] max-[389px]:pt-[18px] max-[389px]:pb-[18px]"
+                >
+                  <!-- ICON AND HEADING -->
+                  <div class="flex items-center">
+                    <div
+                      class="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full border border-[#C7C5FF] bg-[#F4EFFE] text-[#131C7D] max-[767px]:h-[44px] max-[767px]:w-[44px] max-[389px]:h-[38px] max-[389px]:w-[38px]"
+                    >
+                      <i
+                        class="fa-solid fa-user-tie text-[20px] max-[767px]:text-[17px] max-[389px]:text-[15px]"
+                      ></i>
+                    </div>
+
+                    <h3
+                      class="ml-[12px] min-w-0 flex-1 font-['inter'] text-[26px] font-bold text-[#131C7D] max-[767px]:text-[20px] max-[389px]:ml-[8px] max-[389px]:text-[17px]"
+                    >
+                      Book a 1-on-1 AI Career Counseling Session
+                    </h3>
+                  </div>
+
+                  <!-- BENEFITS -->
+                  <div class="pt-[10px] max-[389px]:pt-[8px]">
+                    <p
+                      class="font-['inter'] font-medium text-[14px] text-[#334155] max-[767px]:text-[12px] max-[389px]:text-[11px]"
+                    >
+                      <i
+                        class="fa-solid fa-check pr-[12px] text-[#A6C83D] max-[389px]:pr-[7px]"
+                      ></i>
+                      Free AI-Driven Skill-Gap Assessment
+                    </p>
+
+                    <p
+                      class="pt-[9px] font-['inter'] font-medium text-[14px] text-[#334155] max-[767px]:text-[12px] max-[389px]:pt-[7px] max-[389px]:text-[11px]"
+                    >
+                      <i
+                        class="fa-solid fa-check pr-[12px] text-[#A6C83D] max-[389px]:pr-[7px]"
+                      ></i>
+                      Personalized Roadmap For Python, Data Science &amp; AI
+                    </p>
+
+                    <p
+                      class="pt-[9px] font-['inter'] font-medium text-[14px] text-[#334155] max-[767px]:text-[12px] max-[389px]:pt-[7px] max-[389px]:text-[11px]"
+                    >
+                      <i
+                        class="fa-solid fa-check pr-[12px] text-[#A6C83D] max-[389px]:pr-[7px]"
+                      ></i>
+                      Live Doubt-Clearing With Industry Mentors
+                    </p>
+                  </div>
+
+                  <!-- BUTTON -->
+                  <div class="pt-[12px] max-[389px]:pt-[10px]">
+                    <a
+                      href="#"
+                      class="inline-flex items-center justify-center rounded-full bg-[#171B82] px-[30.5px] py-[16px] font-['asans'] text-[20px] text-white transition-colors duration-300 hover:bg-[#292FA5] max-[767px]:px-[22px] max-[767px]:py-[12px] max-[767px]:text-[16px] max-[389px]:px-[18px] max-[389px]:py-[10px] max-[389px]:text-[14px]"
+                    >
+                      Book Free Session
+                    </a>
+                  </div>
+                </div>
+
+                <!-- MAP -->
+                <div class="w-full pt-[10px] max-[389px]:pt-[8px]">
+                  <iframe
+                    title="Edu-predict location"
+                    src="https://maps.google.com/maps?q=Sector%20V%2C%20Salt%20Lake%2C%20Kolkata&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                    class="block h-[300px] w-full rounded-[12px] border-0 max-[767px]:h-[220px] max-[389px]:h-[180px]"
+                    loading="lazy"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ-section -->
+
+      <section
+        class="w-full bg-white pt-[80px] pb-[80px] max-[767px]:pt-[30px] max-[767px]:pb-[35px]"
+      >
+        <div class="container">
+          <!-- FAQ BADGE -->
+          <div class="flex justify-center">
+            <div
+              class="inline-flex items-center rounded-full bg-[#F4EFFE] px-[10px] py-[5px]"
+            >
+              <i
+                class="fa-solid fa-graduation-cap text-[10px] text-[#131C7D]"
+              ></i>
+              <span
+                class="pl-[6px] font-['asans'] text-[10px] font-normal text-[#131C7D]"
+              >
+                FAQs
+              </span>
+            </div>
+          </div>
+
+          <!-- FAQ QUESTIONS -->
+          <div class="mx-auto w-full max-w-[1100px] pt-[24px]">
+            <!-- QUESTION 1 -->
+            <details
+              class="group border border-[#A5A9D8] rounded-[8px] mb-[10px]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between px-[18px] py-[11px] max-[480px]:px-[10px]"
+              >
+                <span
+                  class="font-['asans'] text-[16px] font-normal text-[#0B0D2C] max-[480px]:text-[13px]"
+                >
+                  What Is An Artificial Intelligence Course?
+                </span>
+
+                <span
+                  class="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full bg-[#E9EAF8] px-[17px] py-[11px]"
+                >
+                  <span
+                    class="max-w-[15px] font-['asans'] text-[22px] font-normal leading-none text-[#131C7D] transition-transform duration-300 group-open:rotate-45"
+                    >+</span
+                  >
+                </span>
+              </summary>
+
+              <div
+                class="px-[18px] pb-[20px] font-['asans'] text-[14px] font-normal text-[#64748B]"
+              >
+                An Artificial Intelligence course introduces you to AI concepts,
+                machine learning, and intelligent systems.
+              </div>
+            </details>
+
+            <!-- QUESTION 2 -->
+            <details
+              class="group border border-[#A5A9D8] rounded-[8px] pt-[5px] mb-[10px]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between px-[18px] py-[11px] max-[480px]:px-[10px]"
+              >
+                <span
+                  class="font-['asans'] text-[16px] font-normal text-[#0B0D2C] max-[480px]:text-[13px]"
+                >
+                  Do I Need To Know Python?
+                </span>
+
+                <span
+                  class="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full bg-[#E9EAF8] px-[17px] py-[11px]"
+                >
+                  <span
+                    class="max-w-[15px] font-['asans'] text-[22px] font-normal leading-none text-[#131C7D] transition-transform duration-300 group-open:rotate-45"
+                    >+</span
+                  >
+                </span>
+              </summary>
+
+              <div
+                class="px-[18px] pb-[20px] font-['asans'] text-[14px] font-normal text-[#64748B]"
+              >
+                Basic programming knowledge is helpful, but you can start
+                learning Python as part of your course.
+              </div>
+            </details>
+
+            <!-- QUESTION 3 -->
+            <details
+              class="group border border-[#A5A9D8] rounded-[8px] pt-[5px] mb-[10px]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between px-[18px] py-[11px] max-[480px]:px-[10px]"
+              >
+                <span
+                  class="font-['asans'] text-[16px] font-normal text-[#0B0D2C] max-[480px]:text-[13px]"
+                >
+                  Do I Need To Know Python To Learn Machine Learning?
+                </span>
+
+                <span
+                  class="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full bg-[#E9EAF8] px-[17px] py-[11px]"
+                >
+                  <span
+                    class="max-w-[15px] font-['asans'] text-[22px] font-normal leading-none text-[#131C7D] transition-transform duration-300 group-open:rotate-45"
+                    >+</span
+                  >
+                </span>
+              </summary>
+
+              <div
+                class="px-[18px] pb-[20px] font-['asans'] text-[14px] font-normal text-[#64748B]"
+              >
+                Python is widely used in machine learning. Learning its
+                fundamentals will help you understand machine learning concepts.
+              </div>
+            </details>
+
+            <!-- QUESTION 4 -->
+            <details
+              class="group border border-[#A5A9D8] rounded-[8px] pt-[5px] mb-[10px]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between px-[18px] py-[11px] max-[480px]:px-[10px]"
+              >
+                <span
+                  class="font-['asans'] text-[16px] font-normal text-[#0B0D2C] max-[480px]:text-[13px]"
+                >
+                  Do You Offer Weekend Batches For College Students And Working
+                  Professionals?
+                </span>
+
+                <span
+                  class="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full bg-[#E9EAF8] px-[17px] py-[11px]"
+                >
+                  <span
+                    class="max-w-[15px] font-['asans'] text-[22px] font-normal leading-none text-[#131C7D] transition-transform duration-300 group-open:rotate-45"
+                    >+</span
+                  >
+                </span>
+              </summary>
+
+              <div
+                class="px-[18px] pb-[20px] font-['asans'] text-[14px] font-normal text-[#64748B]"
+              >
+                Please contact our academic desk for information about available
+                weekend batches and schedules.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="block w-full min-w-0 max-w-full bg-[#071126]">
+      <!-- FOOTER INNER CONTAINER -->
+      <div
+        class="box-border w-full max-w-[1823px] mx-auto px-[40px] max-[1023px]:px-[24px] max-[600px]:px-[16px]"
+      >
+        <!-- FOOTER MAIN ROW -->
+        <div
+          class="row !mx-0 items-start pt-[40px] pb-[68px] border-b border-[#1B293D] max-[1023px]:pb-[40px] max-[600px]:pt-[30px] max-[600px]:pb-[30px]"
+        >
+          <!-- COMPANY INFORMATION -->
+          <div
+            class="col col-28 !w-[28%] !max-w-[28%] !basis-[28%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[1023px]:mb-[30px]"
+          >
+            <a href="index.html" class="inline-block mb-[22px]">
+              <img
+                src="./assets/footer_logo.png"
+                alt="EDU-PREDICT"
+                class="block w-full max-w-[185px] h-auto max-[600px]:max-w-[160px]"
+              />
+            </a>
+
+            <p
+              class="w-full max-w-[404px] mb-[22px] font-['asans'] text-[16px] leading-[1.5] text-[#B6B6B6] max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              ABC Academy is a premier AI-enabled tech institute dedicated to
+              preparing the next generation of data scientists and developers
+              through supervised ML methodologies.
+            </p>
+
+            <a
+              href="#"
+              class="flex items-start mb-[16px] font-['asans'] text-[16px] leading-[1.5] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              <i
+                class="fa-solid fa-location-dot mr-[12px] mt-[4px] shrink-0"
+              ></i>
+              <span class="min-w-0 break-words"
+                >Sector V, Salt Lake City, Kolkata, West Bengal, India</span
+              >
+            </a>
+
+            <a
+              href="mailto:admission@abcacademy.edu"
+              class="flex items-center mb-[16px] break-all font-['asans'] text-[16px] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              <i class="fa-solid fa-envelope mr-[12px] shrink-0"></i>
+              <span>admission@abcacademy.edu</span>
+            </a>
+
+            <a
+              href="tel:+913340401234"
+              class="flex items-center font-['asans'] text-[16px] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              <i class="fa-solid fa-phone mr-[12px] shrink-0"></i>
+              +91 33 4040 1234
+            </a>
+          </div>
+
+          <!-- ACADEMIC PROGRAMS -->
+          <div
+            class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[600px]:mb-[30px]"
+          >
+            <h3
+              class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]"
+            >
+              Academic Programs
+            </h3>
+
+            <ul class="list-none">
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Python for Data Science</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Machine Learning Fundamentals</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Advanced Django Architectures</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Full Stack Web Development</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Linear Regression Deep Dive</a
+                >
+              </li>
+              <li>
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Neural Networks Workshop</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- SEO TARGETED TRACKS -->
+          <div
+            class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[600px]:mb-[30px]"
+          >
+            <h3
+              class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]"
+            >
+              SEO Targeted Tracks
+            </h3>
+
+            <ul class="list-none">
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >AI Course in Kolkata</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >ML Engineering Certification</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Best Python Institute India</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Supervised Learning Modules</a
+                >
+              </li>
+              <li>
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Career in Predictive Analytics</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- DIRECT PORTALS -->
+          <div
+            class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full"
+          >
+            <h3
+              class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]"
+            >
+              Direct Portals
+            </h3>
+
+            <ul class="list-none">
+              <li class="mb-[16px]">
+                <a
+                  href="student-dashboard.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Student Dashboard</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="faculty.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Faculty LMS Portal</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="examination.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Examination Center</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="prediction.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >ML Prediction Tool</a
+                >
+              </li>
+              <li>
+                <a
+                  href="placement.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Placement Cell</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- FOOTER COPYRIGHT -->
+        <div
+          class="row !mx-0 pt-[32px] pb-[32px] max-[600px]:pt-[22px] max-[600px]:pb-[22px]"
+        >
+          <div class="col w-full max-w-full">
+            <p
+              class="font-['asans'] text-[14px] leading-[1.6] text-[#B6B6B6] max-[600px]:text-[12px]"
+            >
+              © 2024
+              <a
+                href="index.html"
+                class="text-[#B6B6B6] hover:text-white transition-colors duration-300"
+              >
+                ABC Academy.
+              </a>
+              All rights reserved. Built with precision for the EDU-PREDICT
+              Ecosystem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/contact.js"></script>
+  </body>
+</html>
