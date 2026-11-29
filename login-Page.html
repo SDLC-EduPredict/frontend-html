@@ -14,469 +14,622 @@
     />
   </head>
   <body>
-
     <!-- navbar_section -->
-   
-<header class="absolute inset-x-0 top-0 z-[999] block w-full min-w-0 bg-[#F4F4F4]">
 
-  <!-- NAVBAR CONTAINER -->
-  <div class="mx-auto w-full max-w-[1760px] px-[40px] max-[767px]:px-[16px] max-[380px]:px-[12px]">
-
-    <nav class="relative flex min-h-[90px] w-full items-center justify-between py-[12px] max-[767px]:min-h-[70px] max-[380px]:min-h-[64px]">
-
-      <!-- LOGO -->
-      <div class="shrink-0">
-        <a href="index.html" class="inline-block">
-          <img
-            src="./assets/logo.png"
-            alt="EDU-PREDICT"
-            class="block h-auto w-full max-w-[325px] max-[1100px]:max-w-[240px] max-[767px]:max-w-[190px] max-[480px]:max-w-[145px] max-[380px]:max-w-[120px]"
-          />
-        </a>
-      </div>
-
-      <!-- DESKTOP NAVIGATION -->
+    <header
+      class="absolute inset-x-0 top-0 z-[999] block w-full min-w-0 bg-[#F4F4F4]"
+    >
+      <!-- NAVBAR CONTAINER -->
       <div
-        id="desktopNav"
-        class="absolute left-1/2 hidden -translate-x-1/2 min-[1100px]:block"
+        class="mx-auto w-full max-w-[1760px] px-[40px] max-[767px]:px-[16px] max-[380px]:px-[12px]"
       >
-        <ul class="flex items-center whitespace-nowrap">
-
-          <li class="mr-[35px] xl:mr-[54px]">
-            <a href="index.html" class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100">
-              Home
-            </a>
-          </li>
-
-          <li class="mr-[35px] xl:mr-[54px]">
-            <a href="about.html" class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100">
-              About 
-            </a>
-          </li>
-
-          <li class="mr-[35px] xl:mr-[54px]">
-            <a href="courses.html" class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100">
-              Courses
-            </a>
-          </li>
-
-          <li class="mr-[35px] xl:mr-[54px]">
-            <a href="categories.html" class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100">
-              Categories
-            </a>
-          </li>
-
-          <li class="mr-[35px] xl:mr-[54px]">
-            <a href="faculty.html" class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100">
-              Faculty
-            </a>
-          </li>
-
-          <li>
-            <a href="contact.html" class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100">
-              Contact
-            </a>
-          </li>
-
-        </ul>
-      </div>
-
-      <!-- RIGHT SIDE BUTTONS -->
-      <div class="ml-auto flex shrink-0 items-center">
-
-        <!-- LOGIN -->
-        <a
-          href="login.html"
-          class="mr-[24px] whitespace-nowrap font-['asans'] text-[18px] text-black transition-colors duration-300 hover:text-[#131C7D] xl:text-[20px] max-[767px]:mr-[12px] max-[480px]:hidden"
+        <nav
+          class="relative flex min-h-[90px] w-full items-center justify-between py-[12px] max-[767px]:min-h-[70px] max-[380px]:min-h-[64px]"
         >
-          Log In
-        </a>
-
-        <!-- REGISTER BUTTON -->
-        <a
-          href="register.html"
-          class="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-[50px] bg-[#131C7D] px-[24px] py-[14px] font-['asans'] text-[18px] text-white shadow-[0_4px_12px_rgba(19,28,125,0.15)] transition-all duration-300 hover:-translate-y-[3px] hover:bg-[#2535B5] hover:shadow-[0_8px_18px_rgba(19,28,125,0.25)] active:translate-y-0 xl:text-[20px] max-[767px]:px-[15px] max-[767px]:py-[11px] max-[767px]:text-[15px] max-[380px]:px-[11px] max-[380px]:py-[9px] max-[380px]:text-[13px]"
-        >
-          Register Now
-        </a>
-
-      </div>
-
-      <!-- HAMBURGER BUTTON -->
-      <button
-        type="button"
-        id="menuBtn"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="mobileNav"
-        class="ml-[18px] hidden h-[40px] w-[40px] shrink-0 cursor-pointer items-center justify-center rounded-[6px] text-[24px] text-[#131C7D] transition-colors duration-300 hover:bg-[#E7E8F5] max-[1099px]:flex max-[380px]:ml-[10px]"
-      >
-        <i id="menuIcon" class="fa-solid fa-bars"></i>
-      </button>
-
-      <!-- MOBILE NAVIGATION DROPDOWN -->
-      <div
-        id="mobileNav"
-        class="absolute left-0 right-0 top-full z-[1000] hidden w-full rounded-b-[10px] border-t border-[#E5E5E5] bg-[#F4F4F4] px-[20px] py-[20px] shadow-[0_8px_25px_rgba(0,0,0,0.12)] max-[380px]:px-[16px]"
-      >
-
-        <ul class="flex w-full flex-col items-start">
-
-          <li class="w-full border-b border-[#E5E5E5] py-[13px]">
-            <a href="index.html" class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]">
-              Home
+          <!-- LOGO -->
+          <div class="shrink-0">
+            <a href="index.html" class="inline-block">
+              <img
+                src="./assets/logo.png"
+                alt="EDU-PREDICT"
+                class="block h-auto w-full max-w-[325px] max-[1100px]:max-w-[240px] max-[767px]:max-w-[190px] max-[480px]:max-w-[145px] max-[380px]:max-w-[120px]"
+              />
             </a>
-          </li>
-
-          <li class="w-full border-b border-[#E5E5E5] py-[13px]">
-            <a href="about.html" class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]">
-              About Institute
-            </a>
-          </li>
-
-          <li class="w-full border-b border-[#E5E5E5] py-[13px]">
-            <a href="courses.html" class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]">
-              Courses
-            </a>
-          </li>
-
-          <li class="w-full border-b border-[#E5E5E5] py-[13px]">
-            <a href="categories.html" class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]">
-              Categories
-            </a>
-          </li>
-
-          <li class="w-full border-b border-[#E5E5E5] py-[13px]">
-            <a href="faculty.html" class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]">
-              Faculty
-            </a>
-          </li>
-
-          <li class="w-full py-[13px]">
-            <a href="contact.html" class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]">
-              Contact
-            </a>
-          </li>
-
-        </ul>
-      </div>
-
-    </nav>
-  </div>
-</header>
-
-
-<!-- banner_section   -->
-
-<main class="w-full min-w-0 max-w-full min-h-screen bg-[#F4F4F4]">
-
-  <!-- MAIN SECTION -->
-  <section class="w-full min-w-0 pt-[162px] pb-[100px] max-[1023px]:pt-[130px] max-[1023px]:pb-[80px] max-[767px]:pt-[110px] max-[767px]:pb-[50px] max-[480px]:pt-[100px]">
-
-    <!-- MAIN CONTAINER -->
-    <div class="mx-auto w-full max-w-[1760px] px-[40px] max-[1023px]:px-[24px] max-[767px]:px-[20px] max-[480px]:px-[16px]">
-
-      <!-- ROW -->
-      <div class="row !mx-0 items-center">
-
-        <!-- LEFT COLUMN: BANNER IMAGE -->
-        <div class="col col-50 !w-1/2 !max-w-1/2 !basis-1/2 min-w-0 flex items-center justify-center max-[767px]:hidden">
-
-          <div class="flex w-full items-center justify-center">
-            <img
-              src="./assets/login_img.png"
-              alt="Students learning and using technology"
-              class="block h-auto w-full max-w-[638px] object-contain"
-            />
           </div>
 
-        </div>
+          <!-- DESKTOP NAVIGATION -->
+          <div
+            id="desktopNav"
+            class="absolute left-1/2 hidden -translate-x-1/2 min-[1100px]:block"
+          >
+            <ul class="flex items-center whitespace-nowrap">
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="index.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Home
+                </a>
+              </li>
 
-        <!-- RIGHT COLUMN: LOGIN FORM -->
-        <div class="col col-50 !w-1/2 !max-w-1/2 !basis-1/2 min-w-0 flex items-center justify-center max-[767px]:!w-full max-[767px]:!max-w-full max-[767px]:!basis-full">
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="about.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  About
+                </a>
+              </li>
 
-          <div class="mx-auto w-full max-w-[576px]">
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="courses.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Courses
+                </a>
+              </li>
 
-            <!-- HEADING -->
-            <div class="mb-[32px] text-center max-[480px]:mb-[25px]">
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="categories.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Categories
+                </a>
+              </li>
 
-              <h1 class="mb-[16px] font-['asans'] text-[36px] font-normal text-black max-[767px]:text-[32px] max-[480px]:text-[28px]">
-                Welcome Back !
-              </h1>
+              <li class="mr-[35px] xl:mr-[54px]">
+                <a
+                  href="faculty.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Faculty
+                </a>
+              </li>
 
-              <p class="font-['asans'] text-[20px] font-normal text-[#767676] max-[480px]:text-[16px]">
-                Please enter your details.
-              </p>
+              <li>
+                <a
+                  href="contact.html"
+                  class="relative inline-block font-['asans'] text-[18px] xl:text-[20px] text-black transition-colors duration-300 after:absolute after:bottom-[-7px] after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#131C7D] after:transition-transform after:duration-300 hover:text-[#131C7D] hover:after:scale-x-100"
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
 
+          <!-- RIGHT SIDE BUTTONS -->
+          <div class="ml-auto flex shrink-0 items-center">
+            <!-- LOGIN -->
+            <a
+              href="login.html"
+              class="mr-[24px] whitespace-nowrap font-['asans'] text-[18px] text-black transition-colors duration-300 hover:text-[#131C7D] xl:text-[20px] max-[767px]:mr-[12px] max-[480px]:hidden"
+            >
+              Log In
+            </a>
+
+            <!-- REGISTER BUTTON -->
+            <a
+              href="register.html"
+              class="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-[50px] bg-[#131C7D] px-[24px] py-[14px] font-['asans'] text-[18px] text-white shadow-[0_4px_12px_rgba(19,28,125,0.15)] transition-all duration-300 hover:-translate-y-[3px] hover:bg-[#2535B5] hover:shadow-[0_8px_18px_rgba(19,28,125,0.25)] active:translate-y-0 xl:text-[20px] max-[767px]:px-[15px] max-[767px]:py-[11px] max-[767px]:text-[15px] max-[380px]:px-[11px] max-[380px]:py-[9px] max-[380px]:text-[13px]"
+            >
+              Register Now
+            </a>
+          </div>
+
+          <!-- HAMBURGER BUTTON -->
+          <button
+            type="button"
+            id="menuBtn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+            class="ml-[18px] hidden h-[40px] w-[40px] shrink-0 cursor-pointer items-center justify-center rounded-[6px] text-[24px] text-[#131C7D] transition-colors duration-300 hover:bg-[#E7E8F5] max-[1099px]:flex max-[380px]:ml-[10px]"
+          >
+            <i id="menuIcon" class="fa-solid fa-bars"></i>
+          </button>
+
+          <!-- MOBILE NAVIGATION DROPDOWN -->
+          <div
+            id="mobileNav"
+            class="absolute left-0 right-0 top-full z-[1000] hidden w-full rounded-b-[10px] border-t border-[#E5E5E5] bg-[#F4F4F4] px-[20px] py-[20px] shadow-[0_8px_25px_rgba(0,0,0,0.12)] max-[380px]:px-[16px]"
+          >
+            <ul class="flex w-full flex-col items-start">
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="index.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Home
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="about.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  About Institute
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="courses.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Courses
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="categories.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Categories
+                </a>
+              </li>
+
+              <li class="w-full border-b border-[#E5E5E5] py-[13px]">
+                <a
+                  href="faculty.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Faculty
+                </a>
+              </li>
+
+              <li class="w-full py-[13px]">
+                <a
+                  href="contact.html"
+                  class="block w-full font-['asans'] text-[17px] text-black transition-colors duration-300 hover:text-[#131C7D]"
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- banner_section   -->
+
+    <main class="w-full min-w-0 max-w-full min-h-screen bg-[#F4F4F4]">
+      <!-- MAIN SECTION -->
+      <section
+        class="w-full min-w-0 pt-[162px] pb-[100px] max-[1023px]:pt-[130px] max-[1023px]:pb-[80px] max-[767px]:pt-[110px] max-[767px]:pb-[50px] max-[480px]:pt-[100px]"
+      >
+        <!-- MAIN CONTAINER -->
+        <div
+          class="mx-auto w-full max-w-[1760px] px-[40px] max-[1023px]:px-[24px] max-[767px]:px-[20px] max-[480px]:px-[16px]"
+        >
+          <!-- ROW -->
+          <div class="row !mx-0 items-center">
+            <!-- LEFT COLUMN: BANNER IMAGE -->
+            <div
+              class="col col-50 !w-1/2 !max-w-1/2 !basis-1/2 min-w-0 flex items-center justify-center max-[767px]:hidden"
+            >
+              <div class="flex w-full items-center justify-center">
+                <img
+                  src="./assets/login_img.png"
+                  alt="Students learning and using technology"
+                  class="block h-auto w-full max-w-[638px] object-contain"
+                />
+              </div>
             </div>
 
-            <!-- LOGIN FORM -->
-            <form id="loginForm" class="w-full" novalidate>
+            <!-- RIGHT COLUMN: LOGIN FORM -->
+            <div
+              class="col col-50 !w-1/2 !max-w-1/2 !basis-1/2 min-w-0 flex items-center justify-center max-[767px]:!w-full max-[767px]:!max-w-full max-[767px]:!basis-full"
+            >
+              <div class="mx-auto w-full max-w-[576px]">
+                <!-- HEADING -->
+                <div class="mb-[32px] text-center max-[480px]:mb-[25px]">
+                  <h1
+                    class="mb-[16px] font-['asans'] text-[36px] font-normal text-black max-[767px]:text-[32px] max-[480px]:text-[28px]"
+                  >
+                    Welcome Back !
+                  </h1>
 
-              <!-- EMAIL INPUT -->
-              <div class="relative mb-[8px] w-full">
-
-                <div class="absolute left-[10px] top-[35%] flex h-[44px] w-[44px] -translate-y-1/2 items-center justify-center rounded-[8px] bg-[#131C7D] text-white max-[480px]:h-[40px] max-[480px]:w-[40px]">
-                  <i class="fa-regular fa-envelope text-[24px] max-[480px]:text-[20px]"></i>
+                  <p
+                    class="font-['asans'] text-[20px] font-normal text-[#767676] max-[480px]:text-[16px]"
+                  >
+                    Please enter your details.
+                  </p>
                 </div>
 
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="Email"
-                  autocomplete="email"
-                  required
-                  class="min-h-[64px] w-full rounded-[10px] mb-[32px] border border-[#CCCCCC] bg-transparent pl-[70px] pr-[16px] font-['asans'] text-[20px] font-normal text-black outline-none transition-all duration-300 placeholder:text-[#767676] focus:border-[#131C7D] max-[480px]:min-h-[58px] max-[480px]:pl-[62px] max-[480px]:text-[16px]"
-                />
+                <!-- LOGIN FORM -->
+                <form id="loginForm" class="w-full" novalidate>
+                  <!-- EMAIL INPUT -->
+                  <div class="relative mb-[8px] w-full">
+                    <div
+                      class="absolute left-[10px] top-[35%] flex h-[44px] w-[44px] -translate-y-1/2 items-center justify-center rounded-[8px] bg-[#131C7D] text-white max-[480px]:h-[40px] max-[480px]:w-[40px]"
+                    >
+                      <i
+                        class="fa-regular fa-envelope text-[24px] max-[480px]:text-[20px]"
+                      ></i>
+                    </div>
 
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="Email"
+                      autocomplete="email"
+                      required
+                      class="min-h-[64px] w-full rounded-[10px] mb-[32px] border border-[#CCCCCC] bg-transparent pl-[70px] pr-[16px] font-['asans'] text-[20px] font-normal text-black outline-none transition-all duration-300 placeholder:text-[#767676] focus:border-[#131C7D] max-[480px]:min-h-[58px] max-[480px]:pl-[62px] max-[480px]:text-[16px]"
+                    />
+                  </div>
+
+                  <!-- EMAIL ERROR MESSAGE -->
+                  <p
+                    id="emailError"
+                    class="mb-[16px] hidden font-['asans'] text-[14px] text-red-600"
+                  ></p>
+
+                  <!-- PASSWORD INPUT -->
+                  <div class="relative mb-[8px] w-full">
+                    <div
+                      class="absolute left-[10px] top-1/2 flex h-[44px] w-[44px] -translate-y-1/2 items-center justify-center rounded-[8px] bg-[#131C7D] text-white max-[480px]:h-[40px] max-[480px]:w-[40px]"
+                    >
+                      <i
+                        class="fa-solid fa-lock text-[24px] max-[480px]:text-[20px]"
+                      ></i>
+                    </div>
+
+                    <input
+                      type="password"
+                      id="password"
+                      name="password"
+                      placeholder="Password"
+                      autocomplete="current-password"
+                      required
+                      class="min-h-[64px] w-full rounded-[10px] border border-[#CCCCCC] bg-transparent pl-[70px] pr-[50px] font-['asans'] text-[20px] font-normal text-black outline-none transition-all duration-300 placeholder:text-[#767676] focus:border-[#131C7D] max-[480px]:min-h-[58px] max-[480px]:pl-[62px] max-[480px]:text-[16px]"
+                    />
+
+                    <!-- SHOW / HIDE PASSWORD -->
+                    <button
+                      type="button"
+                      id="togglePassword"
+                      aria-label="Show password"
+                      aria-pressed="false"
+                      class="absolute right-[16px] top-1/2 -translate-y-1/2 text-[#767676] transition-colors duration-300 hover:text-[#131C7D]"
+                    >
+                      <i id="eyeIcon" class="fa-regular fa-eye text-[20px]"></i>
+                    </button>
+                  </div>
+
+                  <!-- PASSWORD ERROR MESSAGE -->
+                  <p
+                    id="passwordError"
+                    class="mb-[16px] hidden font-['asans'] text-[14px] text-red-600"
+                  ></p>
+
+                  <!-- REMEMBER AND FORGOT PASSWORD -->
+                  <div
+                    class="mb-[32px] flex flex-wrap items-center justify-between max-[480px]:mb-[25px]"
+                  >
+                    <label
+                      class="flex cursor-pointer items-center font-['asans'] text-[20px] font-normal text-[#767676] max-[480px]:text-[14px]"
+                    >
+                      <input
+                        type="checkbox"
+                        id="rememberMe"
+                        class="mr-[10px] h-[15px] w-[15px] cursor-pointer accent-[#131C7D]"
+                      />
+
+                      Remember Me
+                    </label>
+
+                    <a
+                      href="forgot-password.html"
+                      class="font-['asans'] text-[20px] font-normal text-[#767676] transition-colors duration-300 hover:text-[#131C7D] max-[480px]:text-[14px]"
+                    >
+                      Forgot Password ?
+                    </a>
+                  </div>
+
+                  <!-- LOGIN BUTTON -->
+                  <button
+                    type="submit"
+                    id="loginBtn"
+                    class="mb-[20px] flex min-h-[56px] w-full items-center justify-center rounded-[10px] bg-[#131C7D] font-['asans'] text-[20px] font-normal text-white transition-all duration-300 ease-in-out hover:bg-[#2535B5] hover:shadow-[0_8px_18px_rgba(19,28,125,0.20)] active:scale-[0.99] max-[480px]:text-[17px]"
+                  >
+                    Log In
+                  </button>
+
+                  <!-- OR DIVIDER -->
+                  <div class="mb-[20px] flex items-center justify-center">
+                    <span
+                      class="block w-full max-w-[157px] border-t border-[#E6E6E6]"
+                    ></span>
+
+                    <span
+                      class="px-[20px] font-['asans'] text-[20px] font-normal text-[#767676] max-[480px]:text-[16px]"
+                    >
+                      Or
+                    </span>
+
+                    <span
+                      class="block w-full max-w-[157px] border-t border-[#E6E6E6]"
+                    ></span>
+                  </div>
+
+                  <!-- GOOGLE LOGIN -->
+                  <a
+                    type="button"
+                    class="mb-[32px] flex min-h-[56px] w-full items-center justify-center rounded-[10px] bg-[#E6E6E6] font-['asans'] text-[20px] font-normal text-black transition-all duration-300 hover:bg-[#DADADA] hover:shadow-[0_5px_12px_rgba(0,0,0,0.08)] max-[480px]:text-[16px]"
+                  >
+                    <img
+                      src="./assets/google_img.png"
+                      alt="Google"
+                      class="mr-[10px] max-w-[24px]"
+                    />
+
+                    Log In with Google
+                  </a>
+
+                  <!-- SIGN UP -->
+                  <p
+                    class="text-center font-['asans'] text-[20px] font-normal text-[#767676] max-[480px]:text-[15px]"
+                  >
+                    Don't have an account?
+
+                    <a
+                      href="register.html"
+                      class="text-[#131C7D] transition-colors duration-300 hover:text-[#2535B5] hover:underline"
+                    >
+                      Sign up
+                    </a>
+                  </p>
+                </form>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
-              <!-- EMAIL ERROR MESSAGE -->
-              <p id="emailError" class="mb-[16px] hidden font-['asans'] text-[14px] text-red-600"></p>
+    <!-- footer_section  -->
 
-
-              <!-- PASSWORD INPUT -->
-              <div class="relative mb-[8px] w-full">
-
-                <div class="absolute left-[10px] top-1/2 flex h-[44px] w-[44px] -translate-y-1/2 items-center justify-center rounded-[8px] bg-[#131C7D] text-white max-[480px]:h-[40px] max-[480px]:w-[40px]">
-                  <i class="fa-solid fa-lock text-[24px] max-[480px]:text-[20px]"></i>
-                </div>
-
-                <input
-                  type="password"
-                  id="password"
-                  name="password"
-                  placeholder="Password"
-                  autocomplete="current-password"
-                  required
-                  class="min-h-[64px] w-full rounded-[10px] border border-[#CCCCCC] bg-transparent pl-[70px] pr-[50px] font-['asans'] text-[20px] font-normal text-black outline-none transition-all duration-300 placeholder:text-[#767676] focus:border-[#131C7D] max-[480px]:min-h-[58px] max-[480px]:pl-[62px] max-[480px]:text-[16px]"
-                />
-
-                <!-- SHOW / HIDE PASSWORD -->
-                <button
-                  type="button"
-                  id="togglePassword"
-                  aria-label="Show password"
-                  aria-pressed="false"
-                  class="absolute right-[16px] top-1/2 -translate-y-1/2 text-[#767676] transition-colors duration-300 hover:text-[#131C7D]"
-                >
-                  <i id="eyeIcon" class="fa-regular fa-eye text-[20px]"></i>
-                </button>
-
-              </div>
-
-              <!-- PASSWORD ERROR MESSAGE -->
-              <p id="passwordError" class="mb-[16px] hidden font-['asans'] text-[14px] text-red-600"></p>
-
-
-              <!-- REMEMBER AND FORGOT PASSWORD -->
-              <div class="mb-[32px] flex flex-wrap items-center justify-between max-[480px]:mb-[25px]">
-
-                <label class="flex cursor-pointer items-center font-['asans'] text-[20px] font-normal text-[#767676] max-[480px]:text-[14px]">
-
-                  <input
-                    type="checkbox"
-                    id="rememberMe"
-                    class="mr-[10px] h-[15px] w-[15px] cursor-pointer accent-[#131C7D]"
-                  />
-
-                  Remember Me
-
-                </label>
-
-                <a
-                  href="forgot-password.html"
-                  class="font-['asans'] text-[20px] font-normal text-[#767676] transition-colors duration-300 hover:text-[#131C7D] max-[480px]:text-[14px]"
-                >
-                  Forgot Password ?
-                </a>
-
-              </div>
-
-
-              <!-- LOGIN BUTTON -->
-              <a
-                type="submit"
-                class="mb-[20px] flex min-h-[56px] w-full items-center justify-center rounded-[10px] bg-[#131C7D] font-['asans'] text-[20px] font-normal text-white transition-all duration-300 ease-in-out hover:bg-[#2535B5] hover:shadow-[0_8px_18px_rgba(19,28,125,0.20)] active:scale-[0.99] max-[480px]:text-[17px]"
-              >
-                Log In
+    <footer class="block w-full min-w-0 max-w-full bg-[#071126]">
+      <!-- FOOTER INNER CONTAINER -->
+      <div
+        class="box-border w-full max-w-[1823px] mx-auto px-[40px] max-[1023px]:px-[24px] max-[600px]:px-[16px]"
+      >
+        <!-- FOOTER MAIN ROW -->
+        <div
+          class="row !mx-0 items-start pt-[40px] pb-[68px] border-b border-[#1B293D] max-[1023px]:pb-[40px] max-[600px]:pt-[30px] max-[600px]:pb-[30px]"
+        >
+          <!-- COMPANY INFORMATION -->
+          <div
+            class="col col-28 !w-[28%] !max-w-[28%] !basis-[28%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[1023px]:mb-[30px]"
+          >
+            <a href="index.html" class="inline-block mb-[22px]">
+              <img
+                src="./assets/footer_logo.png"
+                alt="EDU-PREDICT"
+                class="block w-full max-w-[185px] h-auto max-[600px]:max-w-[160px]"
+              />
             </a>
 
+            <p
+              class="w-full max-w-[404px] mb-[22px] font-['asans'] text-[16px] leading-[1.5] text-[#B6B6B6] max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              ABC Academy is a premier AI-enabled tech institute dedicated to
+              preparing the next generation of data scientists and developers
+              through supervised ML methodologies.
+            </p>
 
-              <!-- OR DIVIDER -->
-              <div class="mb-[20px] flex items-center justify-center">
-
-                <span class="block w-full max-w-[157px] border-t border-[#E6E6E6]"></span>
-
-                <span class="px-[20px] font-['asans'] text-[20px] font-normal text-[#767676] max-[480px]:text-[16px]">
-                  Or
-                </span>
-
-                <span class="block w-full max-w-[157px] border-t border-[#E6E6E6]"></span>
-
-              </div>
-
-
-              <!-- GOOGLE LOGIN -->
-              <a
-                type="button"
-                class="mb-[32px] flex min-h-[56px] w-full items-center justify-center rounded-[10px] bg-[#E6E6E6] font-['asans'] text-[20px] font-normal text-black transition-all duration-300 hover:bg-[#DADADA] hover:shadow-[0_5px_12px_rgba(0,0,0,0.08)] max-[480px]:text-[16px]"
+            <a
+              href="#"
+              class="flex items-start mb-[16px] font-['asans'] text-[16px] leading-[1.5] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              <i
+                class="fa-solid fa-location-dot mr-[12px] mt-[4px] shrink-0"
+              ></i>
+              <span class="min-w-0 break-words"
+                >Sector V, Salt Lake City, Kolkata, West Bengal, India</span
               >
-
-                <img
-                  src="./assets/google_img.png"
-                  alt="Google"
-                  class="mr-[10px] max-w-[24px]"
-                />
-
-                Log In with Google
-
             </a>
 
+            <a
+              href="mailto:admission@abcacademy.edu"
+              class="flex items-center mb-[16px] break-all font-['asans'] text-[16px] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              <i class="fa-solid fa-envelope mr-[12px] shrink-0"></i>
+              <span>admission@abcacademy.edu</span>
+            </a>
 
-              <!-- SIGN UP -->
-              <p class="text-center font-['asans'] text-[20px] font-normal text-[#767676] max-[480px]:text-[15px]">
-
-                Don't have an account?
-
-                <a
-                  href="register.html"
-                  class="text-[#131C7D] transition-colors duration-300 hover:text-[#2535B5] hover:underline"
-                >
-                  Sign up
-                </a>
-
-              </p>
-
-            </form>
-
+            <a
+              href="tel:+913340401234"
+              class="flex items-center font-['asans'] text-[16px] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+            >
+              <i class="fa-solid fa-phone mr-[12px] shrink-0"></i>
+              +91 33 4040 1234
+            </a>
           </div>
 
+          <!-- ACADEMIC PROGRAMS -->
+          <div
+            class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[600px]:mb-[30px]"
+          >
+            <h3
+              class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]"
+            >
+              Academic Programs
+            </h3>
+
+            <ul class="list-none">
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Python for Data Science</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Machine Learning Fundamentals</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Advanced Django Architectures</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Full Stack Web Development</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Linear Regression Deep Dive</a
+                >
+              </li>
+              <li>
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Neural Networks Workshop</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- SEO TARGETED TRACKS -->
+          <div
+            class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[600px]:mb-[30px]"
+          >
+            <h3
+              class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]"
+            >
+              SEO Targeted Tracks
+            </h3>
+
+            <ul class="list-none">
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >AI Course in Kolkata</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >ML Engineering Certification</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Best Python Institute India</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Supervised Learning Modules</a
+                >
+              </li>
+              <li>
+                <a
+                  href="courses.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Career in Predictive Analytics</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- DIRECT PORTALS -->
+          <div
+            class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full"
+          >
+            <h3
+              class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]"
+            >
+              Direct Portals
+            </h3>
+
+            <ul class="list-none">
+              <li class="mb-[16px]">
+                <a
+                  href="student-dashboard.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Student Dashboard</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="faculty.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Faculty LMS Portal</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="examination.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Examination Center</a
+                >
+              </li>
+              <li class="mb-[16px]">
+                <a
+                  href="prediction.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >ML Prediction Tool</a
+                >
+              </li>
+              <li>
+                <a
+                  href="placement.html"
+                  class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]"
+                  >Placement Cell</a
+                >
+              </li>
+            </ul>
+          </div>
         </div>
 
+        <!-- FOOTER COPYRIGHT -->
+        <div
+          class="row !mx-0 pt-[32px] pb-[32px] max-[600px]:pt-[22px] max-[600px]:pb-[22px]"
+        >
+          <div class="col w-full max-w-full">
+            <p
+              class="font-['asans'] text-[14px] leading-[1.6] text-[#B6B6B6] max-[600px]:text-[12px]"
+            >
+              © 2024
+              <a
+                href="index.html"
+                class="text-[#B6B6B6] hover:text-white transition-colors duration-300"
+              >
+                ABC Academy.
+              </a>
+              All rights reserved. Built with precision for the EDU-PREDICT
+              Ecosystem.
+            </p>
+          </div>
+        </div>
       </div>
-
-    </div>
-
-  </section>
-
-</main>
-
-
-
-  <!-- footer_section  -->
-
-<footer class="block w-full min-w-0 max-w-full bg-[#071126]">
-
-  <!-- FOOTER INNER CONTAINER -->
-  <div class="box-border w-full max-w-[1823px] mx-auto px-[40px] max-[1023px]:px-[24px] max-[600px]:px-[16px]">
-
-    <!-- FOOTER MAIN ROW -->
-    <div class="row !mx-0 items-start pt-[40px] pb-[68px] border-b border-[#1B293D] max-[1023px]:pb-[40px] max-[600px]:pt-[30px] max-[600px]:pb-[30px]">
-
-      <!-- COMPANY INFORMATION -->
-      <div class="col col-28 !w-[28%] !max-w-[28%] !basis-[28%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[1023px]:mb-[30px]">
-
-        <a href="index.html" class="inline-block mb-[22px]">
-          <img src="./assets/footer_logo.png" alt="EDU-PREDICT" class="block w-full max-w-[185px] h-auto max-[600px]:max-w-[160px]">
-        </a>
-
-        <p class="w-full max-w-[404px] mb-[22px] font-['asans'] text-[16px] leading-[1.5] text-[#B6B6B6] max-[1023px]:text-[15px] max-[600px]:text-[14px]">
-          ABC Academy is a premier AI-enabled tech institute dedicated to preparing the next generation of data scientists and developers through supervised ML methodologies.
-        </p>
-
-        <a href="#" class="flex items-start mb-[16px] font-['asans'] text-[16px] leading-[1.5] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">
-          <i class="fa-solid fa-location-dot mr-[12px] mt-[4px] shrink-0"></i>
-          <span class="min-w-0 break-words">Sector V, Salt Lake City, Kolkata, West Bengal, India</span>
-        </a>
-
-        <a href="mailto:admission@abcacademy.edu" class="flex items-center mb-[16px] break-all font-['asans'] text-[16px] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">
-          <i class="fa-solid fa-envelope mr-[12px] shrink-0"></i>
-          <span>admission@abcacademy.edu</span>
-        </a>
-
-        <a href="tel:+913340401234" class="flex items-center font-['asans'] text-[16px] text-[#B6B6B6] hover:text-white transition-colors duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">
-          <i class="fa-solid fa-phone mr-[12px] shrink-0"></i>
-          +91 33 4040 1234
-        </a>
-
-      </div>
-
-      <!-- ACADEMIC PROGRAMS -->
-      <div class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[600px]:mb-[30px]">
-
-        <h3 class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]">
-          Academic Programs
-        </h3>
-
-        <ul class="list-none">
-          <li class="mb-[16px]"><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Python for Data Science</a></li>
-          <li class="mb-[16px]"><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Machine Learning Fundamentals</a></li>
-          <li class="mb-[16px]"><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Advanced Django Architectures</a></li>
-          <li class="mb-[16px]"><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Full Stack Web Development</a></li>
-          <li class="mb-[16px]"><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Linear Regression Deep Dive</a></li>
-          <li><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Neural Networks Workshop</a></li>
-        </ul>
-
-      </div>
-
-      <!-- SEO TARGETED TRACKS -->
-      <div class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full max-[600px]:mb-[30px]">
-
-        <h3 class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]">
-          SEO Targeted Tracks
-        </h3>
-
-        <ul class="list-none">
-          <li class="mb-[16px]"><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">AI Course in Kolkata</a></li>
-          <li class="mb-[16px]"><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">ML Engineering Certification</a></li>
-          <li class="mb-[16px]"><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Best Python Institute India</a></li>
-          <li class="mb-[16px]"><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Supervised Learning Modules</a></li>
-          <li><a href="courses.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Career in Predictive Analytics</a></li>
-        </ul>
-
-      </div>
-
-      <!-- DIRECT PORTALS -->
-      <div class="col col-24 !w-[24%] !max-w-[24%] !basis-[24%] min-w-0 max-[1023px]:!w-1/2 max-[1023px]:!max-w-1/2 max-[1023px]:!basis-1/2 max-[600px]:!w-full max-[600px]:!max-w-full max-[600px]:!basis-full">
-
-        <h3 class="mb-[24px] font-['asans'] text-[18px] text-white max-[1023px]:text-[17px] max-[600px]:text-[16px]">
-          Direct Portals
-        </h3>
-
-        <ul class="list-none">
-          <li class="mb-[16px]"><a href="student-dashboard.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Student Dashboard</a></li>
-          <li class="mb-[16px]"><a href="faculty.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Faculty LMS Portal</a></li>
-          <li class="mb-[16px]"><a href="examination.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Examination Center</a></li>
-          <li class="mb-[16px]"><a href="prediction.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">ML Prediction Tool</a></li>
-          <li><a href="placement.html" class="inline-block text-[16px] text-[#B6B6B6] font-['asans'] hover:text-white hover:translate-x-[4px] transition-all duration-300 max-[1023px]:text-[15px] max-[600px]:text-[14px]">Placement Cell</a></li>
-        </ul>
-
-      </div>
-
-    </div>
-
-    <!-- FOOTER COPYRIGHT -->
-    <div class="row !mx-0 pt-[32px] pb-[32px] max-[600px]:pt-[22px] max-[600px]:pb-[22px]">
-
-      <div class="col w-full max-w-full">
-
-        <p class="font-['asans'] text-[14px] leading-[1.6] text-[#B6B6B6] max-[600px]:text-[12px]">
-          © 2024
-          <a href="index.html" class="text-[#B6B6B6] hover:text-white transition-colors duration-300">
-            ABC Academy.
-          </a>
-          All rights reserved. Built with precision for the EDU-PREDICT Ecosystem.
-        </p>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</footer>
+    </footer>
 
     <script src="./js/script.js"></script>
   </body>

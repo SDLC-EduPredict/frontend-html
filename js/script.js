@@ -120,454 +120,141 @@ document.addEventListener("DOMContentLoaded", function () {
 // SELECT HTML ELEMENTS
 // =====================================
 
-const loginForm = document.getElementById("loginForm");
-
-const emailInput = document.getElementById("email");
-const passwordInput = document.getElementById("password");
-
-const emailError = document.getElementById("emailError");
-const passwordError = document.getElementById("passwordError");
-
-const togglePassword = document.getElementById("togglePassword");
-const eyeIcon = document.getElementById("eyeIcon");
-
-// =====================================
-// REGEX VALIDATION
-// =====================================
-
-// Email validation
-const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
-
-// Password validation:
-// Minimum 8 characters
-// At least one uppercase letter
-// At least one lowercase letter
-// At least one number
-// At least one special character
-
-const passwordRegex =
-  /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@#$!%&*])[A-Za-z\d@#$!%&*]{8,}$/;
-
-// =====================================
-// SHOW / HIDE PASSWORD
-// =====================================
-
-togglePassword.addEventListener("click", function () {
-  if (passwordInput.type === "password") {
-    passwordInput.type = "text";
-
-    eyeIcon.classList.replace("fa-eye", "fa-eye-slash");
-
-    togglePassword.setAttribute("aria-label", "Hide password");
-    togglePassword.setAttribute("aria-pressed", "true");
-  } else {
-    passwordInput.type = "password";
-
-    eyeIcon.classList.replace("fa-eye-slash", "fa-eye");
-
-    togglePassword.setAttribute("aria-label", "Show password");
-    togglePassword.setAttribute("aria-pressed", "false");
-  }
-});
-
-// =====================================
-// EMAIL VALIDATION FUNCTION
-// =====================================
-
-function validateEmail() {
-  const email = emailInput.value.trim();
-
-  if (email === "") {
-    emailError.textContent = "Email is required.";
-
-    emailError.classList.remove("hidden");
-
-    emailInput.classList.add("!border-red-500");
-
-    return false;
-  } else if (!emailRegex.test(email)) {
-    emailError.textContent = "Please enter a valid email address.";
-
-    emailError.classList.remove("hidden");
-
-    emailInput.classList.add("!border-red-500");
-
-    return false;
-  } else {
-    emailError.classList.add("hidden");
-
-    emailInput.classList.remove("!border-red-500");
-
-    return true;
-  }
-}
-
-// =====================================
-// PASSWORD VALIDATION FUNCTION
-// =====================================
-
-function validatePassword() {
-  const password = passwordInput.value;
-
-  if (password === "") {
-    passwordError.textContent = "Password is required.";
-
-    passwordError.classList.remove("hidden");
-
-    passwordInput.classList.add("!border-red-500");
-
-    return false;
-  } else if (!passwordRegex.test(password)) {
-    passwordError.textContent =
-      "Password must have at least 8 characters, uppercase, lowercase, number and special character.";
-
-    passwordError.classList.remove("hidden");
-
-    passwordInput.classList.add("!border-red-500");
-
-    return false;
-  } else {
-    passwordError.classList.add("hidden");
-
-    passwordInput.classList.remove("!border-red-500");
-
-    return true;
-  }
-}
-
-// =====================================
-// FORM SUBMIT VALIDATION
-// =====================================
-
-loginForm.addEventListener("submit", function (event) {
-  event.preventDefault();
-
-  const emailValid = validateEmail();
-
-  const passwordValid = validatePassword();
-
-  if (emailValid && passwordValid) {
-    alert("Form validation successful!");
-
-    // Your login API request will go here.
-  }
-});
-
-// =====================================
-// LIVE VALIDATION
-// =====================================
-
-emailInput.addEventListener("input", function () {
-  if (emailInput.value.trim() !== "") {
-    validateEmail();
-  } else {
-    emailError.classList.add("hidden");
-    emailInput.classList.remove("!border-red-500");
-  }
-});
-
-passwordInput.addEventListener("input", function () {
-  if (passwordInput.value !== "") {
-    validatePassword();
-  } else {
-    passwordError.classList.add("hidden");
-    passwordInput.classList.remove("!border-red-500");
-  }
-});
-
-//registration page validation
-
 document.addEventListener("DOMContentLoaded", function () {
-  const registrationForm = document.getElementById("registrationForm");
+  const loginForm = document.getElementById("loginForm");
 
-  // Stop if this is not the registration page
-  if (!registrationForm) return;
+  if (!loginForm) return;
 
-  const firstName = document.getElementById("firstName");
-  const lastName = document.getElementById("lastName");
-  const email = document.getElementById("email");
-  const password = document.getElementById("password");
-  const confirmPassword = document.getElementById("confirmPassword");
-  const mobile = document.getElementById("mobile");
-  const registerBtn = document.getElementById("registerBtn");
+  const emailInput = document.getElementById("email");
+  const passwordInput = document.getElementById("password");
 
-  const inputs = [
-    firstName,
-    lastName,
-    email,
-    password,
-    confirmPassword,
-    mobile,
-  ];
+  const emailError = document.getElementById("emailError");
+  const passwordError = document.getElementById("passwordError");
 
-  // Check that all required elements exist
-  if (inputs.some((input) => !input) || !registerBtn) {
-    console.error(
-      "Registration form elements are missing. Check your HTML IDs.",
-    );
-    return;
-  }
+  const togglePassword = document.getElementById("togglePassword");
+  const eyeIcon = document.getElementById("eyeIcon");
 
-  // Regex patterns
-  const nameRegex = /^[A-Z][a-zA-Z]*$/;
   const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
-  const specialCharRegex = /[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>/?]/;
-  const mobileRegex = /^[6-9]\d{9}$/;
 
-  // Show error message using innerText
-  function showError(input, message) {
-    const error = document.getElementById(input.id + "Error");
-
-    if (!error) return;
-
-    error.innerText = message;
-    error.classList.remove("hidden");
+  // Show error
+  function showError(input, errorElement, message) {
+    errorElement.textContent = message;
+    errorElement.classList.remove("hidden");
     input.classList.add("!border-red-500");
   }
 
-  // Remove error message
-  function removeError(input) {
-    const error = document.getElementById(input.id + "Error");
-
-    if (!error) return;
-
-    error.innerText = "";
-    error.classList.add("hidden");
+  // Remove error
+  function removeError(input, errorElement) {
+    errorElement.textContent = "";
+    errorElement.classList.add("hidden");
     input.classList.remove("!border-red-500");
   }
 
-  // First Name Validation
-  function validateFirstName() {
-    const value = firstName.value.trim();
-
-    if (value === "") {
-      showError(firstName, "First name is required.");
-      return false;
-    }
-
-    if (!nameRegex.test(value)) {
-      showError(
-        firstName,
-        "First letter must be capital. Only letters are allowed.",
-      );
-      return false;
-    }
-
-    removeError(firstName);
-    return true;
-  }
-
-  // Last Name Validation
-  function validateLastName() {
-    const value = lastName.value.trim();
-
-    if (value === "") {
-      showError(lastName, "Last name is required.");
-      return false;
-    }
-
-    if (!nameRegex.test(value)) {
-      showError(
-        lastName,
-        "First letter must be capital. Only letters are allowed.",
-      );
-      return false;
-    }
-
-    removeError(lastName);
-    return true;
-  }
-
-  // Email Validation
+  // Email validation
   function validateEmail() {
-    const value = email.value.trim();
+    const email = emailInput.value.trim();
 
-    if (value === "") {
-      showError(email, "Email address is required.");
+    if (email === "") {
+      showError(emailInput, emailError, "Email is required.");
       return false;
     }
 
-    if (!emailRegex.test(value)) {
-      showError(email, "Please enter a valid email address.");
+    if (!emailRegex.test(email)) {
+      showError(emailInput, emailError, "Enter a valid email address.");
       return false;
     }
 
-    removeError(email);
+    removeError(emailInput, emailError);
     return true;
   }
 
-  // Create Password Validation
+  // Password validation
   function validatePassword() {
-    const value = password.value;
-
-    if (value === "") {
-      showError(password, "Password is required.");
+    if (passwordInput.value.trim() === "") {
+      showError(passwordInput, passwordError, "Password is required.");
       return false;
     }
 
-    if (value.length < 8) {
-      showError(password, "Password must contain at least 8 characters.");
-      return false;
-    }
-
-    if (/\s/.test(value)) {
-      showError(password, "Password must not contain spaces.");
-      return false;
-    }
-
-    if (!specialCharRegex.test(value)) {
-      showError(
-        password,
-        "Password must contain at least one special character, e.g. @, #, $ or !.",
-      );
-      return false;
-    }
-
-    removeError(password);
+    removeError(passwordInput, passwordError);
     return true;
   }
 
-  // Confirm Password Validation
-  function validateConfirmPassword() {
-    const value = confirmPassword.value;
+  // Show / hide password
+  if (togglePassword) {
+    togglePassword.addEventListener("click", function () {
+      const isPassword = passwordInput.type === "password";
 
-    if (value === "") {
-      showError(confirmPassword, "Please confirm your password.");
-      return false;
-    }
+      passwordInput.type = isPassword ? "text" : "password";
 
-    if (value !== password.value) {
-      showError(
-        confirmPassword,
-        "Confirm password must match Create Password.",
-      );
-      return false;
-    }
-
-    removeError(confirmPassword);
-    return true;
-  }
-
-  // Mobile Number Validation
-  function validateMobile() {
-    const value = mobile.value.trim();
-
-    if (value === "") {
-      showError(mobile, "Mobile number is required.");
-      return false;
-    }
-
-    const cleanedMobile = value.replace(/^\+91\s*/, "").replace(/[\s-]/g, "");
-
-    if (!mobileRegex.test(cleanedMobile)) {
-      showError(mobile, "Enter a valid 10-digit Indian mobile number.");
-      return false;
-    }
-
-    removeError(mobile);
-    return true;
-  }
-
-  // Show / Hide Password
-  function togglePasswordVisibility(buttonId, inputId) {
-    const button = document.getElementById(buttonId);
-    const input = document.getElementById(inputId);
-
-    if (!button || !input) return;
-
-    const icon = button.querySelector("i");
-
-    button.addEventListener("click", function () {
-      if (input.type === "password") {
-        input.type = "text";
-
-        if (icon) {
-          icon.classList.replace("fa-eye", "fa-eye-slash");
-        }
-
-        button.setAttribute("aria-label", "Hide password");
-      } else {
-        input.type = "password";
-
-        if (icon) {
-          icon.classList.replace("fa-eye-slash", "fa-eye");
-        }
-
-        button.setAttribute("aria-label", "Show password");
+      if (eyeIcon) {
+        eyeIcon.classList.toggle("fa-eye", !isPassword);
+        eyeIcon.classList.toggle("fa-eye-slash", isPassword);
       }
+
+      togglePassword.setAttribute("aria-pressed", String(isPassword));
+
+      togglePassword.setAttribute(
+        "aria-label",
+        isPassword ? "Hide password" : "Show password",
+      );
     });
   }
 
-  togglePasswordVisibility("togglePassword", "password");
-  togglePasswordVisibility("toggleConfirmPassword", "confirmPassword");
-
-  // Live Validation
-  firstName.addEventListener("input", validateFirstName);
-  lastName.addEventListener("input", validateLastName);
-  email.addEventListener("input", validateEmail);
-
-  password.addEventListener("input", function () {
-    validatePassword();
-
-    if (confirmPassword.value !== "") {
-      validateConfirmPassword();
-    }
-  });
-
-  confirmPassword.addEventListener("input", validateConfirmPassword);
-  mobile.addEventListener("input", validateMobile);
-
-  // Validate on Blur
-  inputs.forEach(function (input) {
-    input.addEventListener("blur", function () {
-      if (input === firstName) validateFirstName();
-      if (input === lastName) validateLastName();
-      if (input === email) validateEmail();
-      if (input === password) validatePassword();
-      if (input === confirmPassword) validateConfirmPassword();
-      if (input === mobile) validateMobile();
-    });
-  });
-
-  // Register Now Button
-  registerBtn.addEventListener("click", function (event) {
+  // Login form submission
+  loginForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
-    const firstNameValid = validateFirstName();
-    const lastNameValid = validateLastName();
     const emailValid = validateEmail();
     const passwordValid = validatePassword();
-    const confirmPasswordValid = validateConfirmPassword();
-    const mobileValid = validateMobile();
 
-    const isFormValid =
-      firstNameValid &&
-      lastNameValid &&
-      emailValid &&
-      passwordValid &&
-      confirmPasswordValid &&
-      mobileValid;
+    if (!emailValid || !passwordValid) {
+      return;
+    }
 
-    if (isFormValid) {
-      alert("Registration validation successful!");
+    // Get registered users
+    const users = JSON.parse(localStorage.getItem("eduPredictUsers") || "[]");
 
-      // Connect your backend registration API here.
+    const enteredEmail = emailInput.value.trim().toLowerCase();
+    const enteredPassword = passwordInput.value;
+
+    // Find matching registered user
+    const loggedInUser = users.find(function (user) {
+      return user.email === enteredEmail && user.password === enteredPassword;
+    });
+
+    if (!loggedInUser) {
+      showError(
+        passwordInput,
+        passwordError,
+        "Invalid email or password. Please check your details.",
+      );
+      return;
+    }
+
+    // Save current logged-in user
+    localStorage.setItem(
+      "eduPredictLoggedInUser",
+      JSON.stringify(loggedInUser),
+    );
+
+    // Redirect according to registered role
+    if (loggedInUser.userType === "Student") {
+      window.location.href = "overview-dash-std.html";
+    } else if (loggedInUser.userType === "Faculty") {
+      window.location.href = "overview-dashboard-facqualty.html";
+    } else if (loggedInUser.userType === "Admin") {
+      window.location.href = "overview-dashboard-admin.html";
     } else {
-      // Find the first invalid input without using an invalid CSS selector
-      const firstInvalid = inputs.find(function (input) {
-        return input.classList.contains("!border-red-500");
-      });
-
-      if (firstInvalid) {
-        firstInvalid.scrollIntoView({
-          behavior: "smooth",
-          block: "center",
-        });
-
-        firstInvalid.focus();
-      }
+      alert("User role not recognized.");
     }
   });
 
-  console.log("Registration validation initialized successfully.");
+  // Live validation
+  emailInput.addEventListener("input", function () {
+    validateEmail();
+  });
+
+  passwordInput.addEventListener("input", function () {
+    validatePassword();
+  });
 });

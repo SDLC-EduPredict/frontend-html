@@ -33,10 +33,7 @@ body {
     src: url('../font/OpenSans-Regular.ttf');
 }
 
-@font-face {
-    font-family: 'plus';
-    src: url('../font/PlusJakartaSans-Regular.ttf');
-}
+
 
 @font-face {
     font-family: 'robo';
